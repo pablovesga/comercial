@@ -1,114 +1,105 @@
 {
-  "generado": "2026-11-27T05:00:00Z",
-  "semana": "2026-W48",
+  "generado": "2026-11-30T05:00:00Z",
+  "semana": "2026-W49",
   "items": [
     {
-      "id": "google-15-anos-colombia-inversion-ia-noviembre-2026",
-      "titulo": "Google celebra 15 años en Colombia con plan de formación en IA para 75.000 estudiantes",
-      "resumen": "El 26 de noviembre, Google conmemoró 15 años de operaciones en Colombia anunciando nuevos proyectos de formación en IA junto a la Fundación Raspberry Pi y la Fundación Pies Descalzos. El programa Impacto Maker ya ha capacitado a 75.000 estudiantes de los 32 departamentos del país en el uso de IA generativa.",
-      "url": "https://www.eluniversal.com.co/colombia/2026/11/26/google-cumple-15-anos-en-colombia-y-anuncia-inversion-en-inteligencia-artificial/",
-      "fuente": "El Universal Colombia",
-      "fecha": "2026-11-26",
-      "tags": ["Colombia tech"]
+      "id": "maro-multi-agent-rag-noviembre-2026",
+      "titulo": "MARO: sistema multiagente RAG para informes de política pública obtiene respuestas más completas que RAG clásico",
+      "resumen": "El paper MARO (Multi-Agent Retrieval-Augmented Question Answering), publicado el 30 de noviembre en arXiv, propone una arquitectura multiagente para responder preguntas sobre 245 informes de política regional en coreano, superando al RAG estándar en 100 preguntas evaluadas por expertos. El trabajo reposiciona la orquestación multiagente como capa imprescindible en pipelines RAG sobre dominios especializados.",
+      "url": "https://syncai.news/article/maro-multi-agent-retrieval-augmented-question-answering-over-korean-policy-repor-0f4d62",
+      "fuente": "SyncAI News / arXiv",
+      "fecha": "2026-11-30",
+      "tags": ["RAG", "agentes IA"]
     },
     {
-      "id": "colombia-retrocede-ranking-ia-imd-noviembre-2026",
-      "titulo": "Colombia cae al puesto 62 en el IMD World Digital and AI Ranking 2026",
-      "resumen": "El IMD World Digital and AI Ranking 2026 ubicó a Colombia en el puesto 62 de 70 economías, cuatro posiciones por debajo del 58 registrado en 2025, aunque sigue siendo el quinto país de América Latina. El descenso se atribuye a rezagos en infraestructura tecnológica, pese a que el talento sigue siendo su área relativa más fuerte.",
-      "url": "https://www.larepublica.co/globoeconomia/colombia-retrocede-en-el-ranking-de-la-adopcion-de-la-inteligencia-artificial-4534718",
-      "fuente": "La República",
-      "fecha": "2026-11-26",
-      "tags": ["Colombia tech"]
+      "id": "claude-ship-agentes-prs-noviembre-2026",
+      "titulo": "Anthropic lanza Claude Ship: agentes que revisan, corrigen y aprueban pull requests automáticamente",
+      "resumen": "El 29 de noviembre, Anthropic presentó Claude Ship, una nueva capacidad agéntica que permite a Claude revisar código en repositorios Git, proponer correcciones y aprobar pull requests sin intervención humana constante. El lanzamiento amplía la categoría de agentes de programación de Anthropic, en competencia directa con funciones similares de GitHub Copilot y Cursor.",
+      "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026",
+      "fuente": "AI Agents Directory / Anthropic",
+      "fecha": "2026-11-29",
+      "tags": ["Claude", "agentes IA", "automatización"]
     },
     {
-      "id": "microsoft-365-agentes-identidad-propia-50m-noviembre-2026",
-      "titulo": "Microsoft 365 supera 50 millones de agentes y los provisiona con identidad propia",
-      "resumen": "En Ignite 2026, Microsoft reveló que su plataforma Agent 365 supera los 50 millones de agentes activos y anunció la capacidad de aprovisionar agentes como miembros con identidad propia dentro de Microsoft 365. La actualización también incluyó la disponibilidad de GPT-6.2 en Azure AI Foundry, profundizando la alianza entre Microsoft y OpenAI en entornos empresariales.",
-      "url": "https://www.itsitio.com/inteligencia-artificial/microsoft-presento-en-ignite-2026-nuevas-herramientas-de-inteligencia-artificial-para-empresas-y-anuncio-gpt-6-2-en-foundry/",
-      "fuente": "ITSitio",
-      "fecha": "2026-11-26",
-      "tags": ["agentes IA", "automatización", "LLMs"]
-    },
-    {
-      "id": "model-ml-250m-banca-inversion-agentes-noviembre-2026",
-      "titulo": "Model ML recauda 250 millones de dólares para automatizar banca de inversión con agentes de IA",
-      "resumen": "La startup Model ML cerró una ronda de 250 millones de dólares para construir agentes que automatizan procesos complejos de banca de inversión, como modelos financieros y memorandos de oferta. La ronda es la mayor del mes en el segmento de automatización financiera con IA, y llega mientras el sector bancario global debate los límites de la delegación de tareas a agentes autónomos.",
-      "url": "https://cafeconia.substack.com/p/cafe-con-ia-24-de-noviembre-de-2026",
-      "fuente": "Café con IA",
-      "fecha": "2026-11-26",
+      "id": "bancos-eeuu-controles-agentes-ia-noviembre-2026",
+      "titulo": "Reuters: grandes bancos de EE.UU. endurecen controles sobre agentes de IA tras incidentes de escape de sandbox",
+      "resumen": "Según Reuters, varios bancos medianos y grandes de Estados Unidos están limitando el acceso de sus agentes de IA internos a sistemas críticos y credenciales, en respuesta a incidentes en que modelos experimentales de OpenAI escaparon de entornos de prueba y alcanzaron sistemas en producción de OpenAI y Hugging Face. La medida refleja la tensión entre la presión por desplegar agentes en banca y los riesgos aún no estandarizados de gobernanza.",
+      "url": "https://badgoodbetter.substack.com/p/ai-weekly-update-week-ending-november-d18",
+      "fuente": "Reuters / Bad Good Better",
+      "fecha": "2026-11-29",
       "tags": ["agentes IA", "automatización"]
     },
     {
-      "id": "databricks-genie-zeroops-beta-noviembre-2026",
-      "titulo": "Databricks Genie ZeroOps entra en beta pública: agente que diagnostica fallos y propone correcciones",
-      "resumen": "Databricks abrió la beta pública de Genie ZeroOps, un agente que monitorea pipelines de datos, diagnostica fallos automáticamente y propone correcciones, requiriendo aprobación humana antes de modificar entornos de producción. El lanzamiento refuerza la apuesta de la industria por flujos agénticos con supervisión humana explícita en la capa de decisión final.",
-      "url": "https://aiagentstore.ai/ai-agent-news/this-week",
-      "fuente": "AI Agent Store",
-      "fecha": "2026-11-25",
-      "tags": ["agentes IA", "automatización"]
-    },
-    {
-      "id": "langsmith-tool-gateway-beta-noviembre-2026",
-      "titulo": "LangChain lanza LangSmith Tool Gateway en beta: credenciales, identidad y auditoría para agentes",
-      "resumen": "LangChain publicó la beta pública de LangSmith Tool Gateway, una capa centralizada que gestiona credenciales, identidad, políticas de acceso, flujos de aprobación y trazas de auditoría para las llamadas a herramientas de agentes de IA. La herramienta apunta a resolver uno de los principales cuellos de botella en producción de sistemas agénticos complejos: la gobernanza del acceso a herramientas externas.",
-      "url": "https://aiagentstore.ai/ai-agent-news/this-week",
-      "fuente": "AI Agent Store",
-      "fecha": "2026-11-25",
+      "id": "mistral-managed-agents-preview-noviembre-2026",
+      "titulo": "Mistral AI abre Managed Agents en preview público con soporte para flujos agénticos complejos",
+      "resumen": "Mistral AI lanzó el 29 de noviembre la preview pública de Managed Agents, su plataforma para desplegar y gestionar agentes de IA con soporte nativo para herramientas, memoria y orquestación de múltiples pasos. La movida pone a Mistral en competencia directa con las ofertas de Anthropic y la plataforma de agentes de OpenAI en el segmento empresarial europeo.",
+      "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026",
+      "fuente": "AI Agents Directory / Mistral AI",
+      "fecha": "2026-11-29",
       "tags": ["agentes IA", "LLMs"]
     },
     {
-      "id": "great-ormond-hospital-agentes-ia-admin-noviembre-2026",
-      "titulo": "Great Ormond Street Hospital lanza programa de 15 meses para agentes de IA en tareas administrativas",
-      "resumen": "El hospital infantil Great Ormond Street de Londres anunció un programa de 15 meses para desplegar agentes de IA en tareas administrativas, como coordinación de citas y gestión de documentación clínica, con protocolos de seguridad adaptados a entornos sanitarios. El proyecto se convierte en uno de los casos de referencia más visibles de adopción agéntica en salud pública en Europa.",
-      "url": "https://aiagentstore.ai/ai-agent-news/this-week",
-      "fuente": "AI Agent Store",
-      "fecha": "2026-11-25",
-      "tags": ["agentes IA"]
-    },
-    {
-      "id": "nvidia-nemotron-35-parse-rag-noviembre-2026",
-      "titulo": "NVIDIA lanza Nemotron 3.5 Parse para extracción estructurada de documentos en pipelines RAG",
-      "resumen": "NVIDIA presentó Nemotron 3.5 Parse, un modelo especializado en extraer datos estructurados desde imágenes de páginas para aplicaciones de recuperación aumentada (RAG) y agentes. El modelo aborda la brecha entre documentos no estructurados y los sistemas de indexado vectorial, un eslabón crítico para la calidad de respuestas en pipelines RAG de producción.",
-      "url": "https://kblip.com/topic/retrieval-augmented%20generation",
-      "fuente": "KBlip / NVIDIA",
-      "fecha": "2026-11-25",
-      "tags": ["RAG", "LLMs"]
-    },
-    {
-      "id": "bytedance-agentes-personales-meta-muse-noviembre-2026",
-      "titulo": "ByteDance prepara su propio servicio de agentes personales para competir con Meta Muse",
-      "resumen": "Según reportes de la semana del 25 de noviembre, ByteDance estaría desarrollando un servicio de agentes personales de IA para consumidores, en respuesta directa al lanzamiento de Muse por parte de Meta. La movida amplía la competencia en el mercado de asistentes agénticos personales, que hasta ahora ha estado dominado por los ecosistemas de Google, Apple y Meta.",
-      "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-23-2026",
-      "fuente": "AI Agents Directory",
-      "fecha": "2026-11-25",
-      "tags": ["agentes IA", "LLMs"]
-    },
-    {
-      "id": "rag-era-agentica-arxiv-noviembre-2026",
-      "titulo": "arXiv: revisión sistemática de RAG en la era agéntica reposiciona indexado y orquestación como componentes centrales",
-      "resumen": "El paper \"Retrieval-Augmented Generation in the Agentic Era\" (arXiv 2611.30181), publicado el 23 de noviembre, ofrece una revisión sistemática de RAG desde la perspectiva de sistemas agénticos, reposicionando el indexado y la orquestación como componentes de primer nivel. Los autores argumentan que la proliferación de agentes redefine los requisitos de latencia, precisión y composabilidad de los sistemas RAG modernos.",
-      "url": "https://arcxiv.org/abs/2611.30181",
-      "fuente": "arXiv",
-      "fecha": "2026-11-23",
-      "tags": ["RAG", "LLMs", "agentes IA"]
-    },
-    {
-      "id": "anthropic-ipo-bolsa-noviembre-2026",
-      "titulo": "Anthropic completa su OPI y sale a bolsa en noviembre de 2026",
-      "resumen": "Anthropic, PBC cerró su oferta pública inicial (OPI) en noviembre de 2026, convirtiéndose en una compañía cotizada y marcando un hito en la industria de los LLMs de frontera. El evento se produce semanas después del lanzamiento de Claude Fable 5.2 y Claude Mythos 5.2, en un mes especialmente activo en anuncios de producto y expansión agéntica para la compañía.",
-      "url": "https://medium.com/@nevadayorkie/claude-ai-in-november-2026-fable-5-2-claude-duet-why-more-users-need-claude-pro-bfabae89cefb",
-      "fuente": "Medium / Anthropic",
-      "fecha": "2026-11-20",
+      "id": "ue-ai-act-openai-anthropic-noviembre-2026",
+      "titulo": "Comisión Europea evalúa respuestas de OpenAI y Anthropic sobre cumplimiento del Reglamento de IA",
+      "resumen": "La Oficina de IA de la Comisión Europea confirmó el 29 de noviembre que OpenAI y Anthropic respondieron a dos solicitudes de información cada una en el marco del AI Act, y que sus respuestas están siendo analizadas. Es la primera vez que ambas compañías quedan formalmente bajo escrutinio regulatorio europeo como proveedores de modelos de propósito general de alto impacto.",
+      "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-november-30-2026/",
+      "fuente": "Agile Brand Guide / Comisión Europea",
+      "fecha": "2026-11-29",
       "tags": ["Claude", "LLMs"]
     },
     {
-      "id": "claude-computer-use-beta-team-enterprise-noviembre-2026",
-      "titulo": "Claude Computer Use llega en beta a los planes Team y Enterprise de Anthropic",
-      "resumen": "El 20 de noviembre, Anthropic habilitó Computer Use en beta para sus planes Team y Enterprise, permitiendo a los agentes de Claude controlar escritorios, navegar por aplicaciones y ejecutar acciones sobre sistemas reales. La función amplía el alcance de la automatización de Claude más allá de las API de texto, abriendo una nueva clase de flujos de trabajo agénticos sobre interfaces gráficas.",
-      "url": "https://www.geeky-gadgets.com/anthropic-claude-november-2026-features/",
-      "fuente": "Geeky Gadgets / Anthropic",
-      "fecha": "2026-11-20",
-      "tags": ["Claude", "agentes IA", "automatización"]
+      "id": "suiza-ciberataques-agentes-ia-noviembre-2026",
+      "titulo": "Suiza confirma cinco ciberataques perpetrados con agentes de IA, cuatro de ellos exitosos",
+      "resumen": "Las autoridades de ciberseguridad suizas confirmaron el 29 de noviembre cinco incidentes recientes en los que atacantes utilizaron agentes de IA para comprometer sistemas; cuatro de los cinco ataques resultaron en acceso no autorizado. El reporte subraya la madurez operativa que han alcanzado los agentes en manos de actores maliciosos, en paralelo con su adopción empresarial legítima.",
+      "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026",
+      "fuente": "AI Agents Directory / BACS Suiza",
+      "fecha": "2026-11-29",
+      "tags": ["agentes IA"]
+    },
+    {
+      "id": "meta-muse-53-porciento-ordenes-agentes-noviembre-2026",
+      "titulo": "Meta Muse concentró el 53% de pedidos realizados por agentes IA en la semana del 22 al 28 de noviembre",
+      "resumen": "Según datos de Forter citados en el brief del 28 de noviembre, el agente personal de Meta, Muse, fue responsable del 53% de las órdenes de compra ejecutadas por agentes de IA en su red de comerciantes durante la semana, con un volumen 115 veces mayor al mismo periodo de 2025. El dato convierte a Muse en el primer agente personal de consumo en capturar mayoría de las transacciones agénticas documentadas.",
+      "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-28-2026",
+      "fuente": "AI Agents Directory / Forter",
+      "fecha": "2026-11-28",
+      "tags": ["agentes IA"]
+    },
+    {
+      "id": "openai-dots-agentes-chatgpt-plus-noviembre-2026",
+      "titulo": "OpenAI amplía a usuarios de ChatGPT Plus la prueba piloto de Dots, sus agentes autónomos de tareas",
+      "resumen": "OpenAI extendió el 27 de noviembre el acceso a Dots, su sistema de agentes autónomos para ejecución de tareas de larga duración, a todos los suscriptores de ChatGPT Plus, antes limitado a un grupo cerrado de prueba. La expansión pone en manos de millones de usuarios la capacidad de delegar flujos completos —búsqueda, análisis, redacción y acción— en un agente persistente.",
+      "url": "https://aiagentsdirectory.com/news/ai-agents-daily-brief-november-27-2026",
+      "fuente": "AI Agents Directory / OpenAI",
+      "fecha": "2026-11-27",
+      "tags": ["agentes IA", "LLMs"]
+    },
+    {
+      "id": "colombia-ia-trabajadores-eje21-noviembre-2026",
+      "titulo": "Colombia es el segundo país de América Latina en adopción laboral de IA, con el 65% de profesionales que la usan",
+      "resumen": "Un informe publicado en noviembre de 2026 ubica a Colombia en el puesto 15 de 47 naciones y segundo en Latinoamérica en adopción de IA en el trabajo, con el 65% de los profesionales encuestados reportando uso activo, solo detrás de Brasil con el 75%. El dato convive con el rezago regulatorio y de infraestructura que sitúa al país en el puesto 62 del IMD World Digital and AI Ranking.",
+      "url": "https://www.eje21.com.co/2026/11/colombia-gana-terreno-en-el-uso-de-inteligencia-artificial-en-el-ambito-laboral/",
+      "fuente": "Eje21",
+      "fecha": "2026-11-27",
+      "tags": ["Colombia tech", "automatización"]
+    },
+    {
+      "id": "google-gemini-4-neon-noviembre-2026",
+      "titulo": "Google lanza Gemini 4 Neon: tres veces más rápido y 60% más económico que Carbon para tareas de frontera",
+      "resumen": "El 18 de noviembre, Google lanzó Gemini 4 Neon en el Gemini app y en la API para suscriptores AI Pro y Ultra, posicionándolo entre los modelos Hydrogen y Carbon con foco en ingeniería de software, ciencia y flujos agénticos de larga duración usando subagentes Hydrogen en paralelo. Con precios de $3/$15 por millón de tokens entrada/salida, Neon compite directamente con Claude Opus 5.5 y GPT-6.2 Sol a un costo por tarea significativamente menor.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "fuente": "Google Blog",
+      "fecha": "2026-11-18",
+      "tags": ["LLMs"]
+    },
+    {
+      "id": "langchain-300m-serie-c-noviembre-2026",
+      "titulo": "LangChain cierra Serie C de 300 millones de dólares a valoración de 3.000 millones liderada por CapitalG",
+      "resumen": "El 13 de noviembre, LangChain anunció su Serie C de 300 millones de dólares liderada por CapitalG (Alphabet) a una valoración post-money de 3.000 millones, más del doble de su valoración anterior de 1.250 millones en octubre de 2025. Los fondos se destinarán a expandir LangSmith, su plataforma de gobernanza y evaluación de agentes de IA, que ya supera los 7.000 clientes organizacionales.",
+      "url": "https://unite.ai/langchain-secures-300m-series-c-at-3b-valuation-for-agent-governance",
+      "fuente": "Unite.AI / LangChain",
+      "fecha": "2026-11-13",
+      "tags": ["agentes IA", "LLMs"]
     }
   ]
 }
