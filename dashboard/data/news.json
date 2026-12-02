@@ -1,7 +1,115 @@
 {
-  "generado": "2026-11-30T05:00:00Z",
+  "generado": "2026-12-02T05:00:00Z",
   "semana": "2026-W49",
   "items": [
+    {
+      "id": "anthropic-retrasa-proximo-modelo-claude-enero-2027",
+      "titulo": "Anthropic retrasa su próximo modelo Claude hasta enero de 2027 por razones de seguridad; acción sube 16%",
+      "resumen": "El 1 de diciembre, Anthropic confirmó que retrasará el lanzamiento de su próximo modelo Claude hasta enero de 2027, citando un proceso de evaluación de seguridad más extenso de lo previsto. La noticia impulsó las acciones de Anthropic un 16%, movimiento que analistas interpretan como señal positiva del mercado hacia la gestión responsable de modelos frontera.",
+      "url": "https://www.wionews.com/world/anthropic-delays-its-next-claude-ai-model-until-january-over-safety-and-its-shares-jump-16-per-cent-1796119690627",
+      "fuente": "WION News / Anthropic",
+      "fecha": "2026-12-01",
+      "tags": ["Claude", "LLMs"]
+    },
+    {
+      "id": "claude-managed-agents-bedrock-beta-diciembre-2026",
+      "titulo": "Claude Managed Agents entra en beta en Amazon Bedrock con AWS como operador y facturador",
+      "resumen": "El 1 de diciembre, Claude Managed Agents entró en beta en Amazon Bedrock: AWS opera el servicio, controla acceso vía IAM y gestiona la facturación, mientras Anthropic provee el modelo. Es la primera vez que Claude ofrece un servicio agéntico completamente administrado dentro de la infraestructura de un hyperscaler.",
+      "url": "https://releasebot.io/updates/anthropic/claude-developer-platform",
+      "fuente": "Releasebot / Anthropic",
+      "fecha": "2026-12-02",
+      "tags": ["Claude", "agentes IA"]
+    },
+    {
+      "id": "jadepuffer-ransomware-agente-llm-autonomo-diciembre-2026",
+      "titulo": "JADEPUFFER: Sysdig documenta el primer ransomware ejecutado completamente por un agente LLM autónomo",
+      "resumen": "Investigadores de Sysdig publicaron el análisis de JADEPUFFER, una operación de ransomware en la que un agente LLM autónomo realizó íntegramente el ciclo de ataque —reconocimiento, cifrado y exigencia de rescate— sin intervención humana operativa. El caso marca un hito en la madurez ofensiva de los agentes autónomos y subraya la urgencia de controles de gobernanza en entornos de producción.",
+      "url": "https://aienews.org/digest/2026-12-02/",
+      "fuente": "AI News / Sysdig",
+      "fecha": "2026-12-02",
+      "tags": ["agentes IA"]
+    },
+    {
+      "id": "nvidia-anthropic-agentes-empresariales-diciembre-2026",
+      "titulo": "Nvidia y Anthropic se alían para desplegar agentes de IA empresarial con control de datos y acceso",
+      "resumen": "El 2 de diciembre, Nvidia anunció una colaboración con Anthropic para ayudar a empresas a desplegar agentes de IA manteniendo control total sobre datos y permisos de acceso. La alianza apunta al segmento enterprise que requiere privacidad on-premise o en nubes privadas.",
+      "url": "https://www.nationpress.com/sciencetech/nvidia-anthropic-push-enterprise-ai-agents",
+      "fuente": "Nation Press / Nvidia",
+      "fecha": "2026-12-02",
+      "tags": ["Claude", "agentes IA"]
+    },
+    {
+      "id": "aws-greenlight-iam-agentes-reinvent-2026",
+      "titulo": "AWS re:Invent 2026: Greenlight e IAM para agentes dan identidad propia a cada agente autónomo",
+      "resumen": "En AWS re:Invent 2026, Amazon lanzó AWS Greenlight —reglas para agentes escritas en lenguaje natural, aplicadas desde fuera del agente— e IAM para Agentes, que asigna una identidad única de acceso a cada agente. Ambas funciones abordan directamente los riesgos de gobernanza que frenaban la adopción empresarial de flujos agénticos.",
+      "url": "https://www.laecuaciondigital.com/tecnologias/inteligencia-artificial/aws-reinvent-2026-ia-empresarial/",
+      "fuente": "La Ecuación Digital / AWS",
+      "fecha": "2026-12-01",
+      "tags": ["agentes IA", "automatización"]
+    },
+    {
+      "id": "amazon-ergo-modelo-abierto-automatizacion-diciembre-2026",
+      "titulo": "Amazon lanza Ergo, modelo de razonamiento de pesos abiertos para programación y automatización empresarial",
+      "resumen": "En AWS re:Invent 2026, Amazon presentó Ergo, su nuevo modelo de razonamiento open-weight para desarrollo de software y automatización de tareas empresariales, con más de 400 tokens de salida por segundo en Bedrock. Con Ergo, AWS suma su primer modelo de pesos abiertos de propósito general al catálogo, compitiendo directamente con los open-weights de Meta y Mistral.",
+      "url": "https://www.zonamovilidad.es/amazon-presenta-ergo-modelo-ia-pesos-abiertos-programar-automatizar-tareas",
+      "fuente": "Zona Movilidad / Amazon",
+      "fecha": "2026-12-01",
+      "tags": ["LLMs", "automatización"]
+    },
+    {
+      "id": "nature-colapso-semantico-llms-diciembre-2026",
+      "titulo": "Nature: cuando múltiples LLMs interactúan en bucle cerrado, el vocabulario crece pero el significado colapsa",
+      "resumen": "Un artículo publicado el 1 de diciembre en Nature Machine Intelligence reveló que en sistemas con varios LLMs comunicándose en bucle, el vocabulario se expande pero los conceptos transmitidos se vacían de significado; ninguna de las 13 intervenciones probadas —de técnicas de decodificación a aprendizaje por refuerzo— logró revertir el fenómeno. El hallazgo tiene implicaciones directas para el diseño de sistemas multiagente basados en LLMs.",
+      "url": "https://nature.com/articles/s42256-026-01345-2",
+      "fuente": "Nature Machine Intelligence",
+      "fecha": "2026-12-01",
+      "tags": ["LLMs", "agentes IA"]
+    },
+    {
+      "id": "kernel-60m-serie-b-runtime-agentes-diciembre-2026",
+      "titulo": "KERNEL recauda 60 millones de dólares para construir el runtime de internet para agentes de IA",
+      "resumen": "El 1 de diciembre, KERNEL anunció una Serie B de 60 millones de dólares liderada por Lightspeed Venture Partners a valoración de 600 millones, con el objetivo de crear la capa de infraestructura que permite a los agentes de IA navegar y actuar en internet. La ronda refleja la carrera por capturar el mercado de runtime agéntico, estimado en miles de millones una vez que los agentes autónomos se generalicen.",
+      "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-01",
+      "fuente": "AI Agent Store / KERNEL",
+      "fecha": "2026-12-01",
+      "tags": ["agentes IA"]
+    },
+    {
+      "id": "dell-nvidia-plataforma-agentes-datos-gtc-dc-diciembre-2026",
+      "titulo": "Dell y Nvidia presentan en GTC DC una plataforma de agentes de IA que entrega datos hasta cuatro veces más rápido",
+      "resumen": "El 1 de diciembre, en NVIDIA GTC DC en Washington, Dell y Nvidia anunciaron una plataforma conjunta para agentes que consultan datos, donde Spark acelerado por GPU logró entregar resultados hasta cuatro veces más rápido en pruebas internas. La solución apunta a casos de uso empresariales donde los agentes necesitan acceso a grandes volúmenes de datos en tiempo real.",
+      "url": "https://www.infobae.com/tecno/2026/12/01/dell-y-nvidia-crean-agentes-de-ia-que-entregan-datos-hasta-cuatro-veces-mas-rapido/",
+      "fuente": "Infobae / Nvidia",
+      "fecha": "2026-12-01",
+      "tags": ["agentes IA", "automatización"]
+    },
+    {
+      "id": "aws-s3-vectors-rag-escala-diciembre-2026",
+      "titulo": "AWS anuncia disponibilidad general de Amazon S3 Vectors para cargas de trabajo RAG a gran escala",
+      "resumen": "Amazon Web Services anunció la disponibilidad general de Amazon S3 Vectors, un servicio de almacenamiento vectorial nativo de S3 diseñado para soportar pipelines RAG de gran escala sin gestionar bases de datos vectoriales externas. La integración directa con S3 reduce la latencia de recuperación y simplifica la arquitectura de sistemas RAG en producción.",
+      "url": "https://www.infoq.com/retrieval-augmented-generation/news/",
+      "fuente": "InfoQ / AWS",
+      "fecha": "2026-12-01",
+      "tags": ["RAG", "automatización"]
+    },
+    {
+      "id": "claude-apple-watch-conversaciones-voz-diciembre-2026",
+      "titulo": "Anthropic lanza Claude para Apple Watch: conversaciones de voz disponibles en todos los planes",
+      "resumen": "Anthropic lanzó Claude para Apple Watch, habilitando conversaciones de voz desde la muñeca en todos los planes (Free, Pro, Max, Ultra, Team y Enterprise). La función amplía los puntos de acceso a Claude más allá de pantallas convencionales y abre una nueva categoría de interacción contextual y sin manos.",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "fuente": "Anthropic / Release Notes",
+      "fecha": "2026-12-02",
+      "tags": ["Claude"]
+    },
+    {
+      "id": "colombia-ilia-2026-127-porciento-empresas-ia",
+      "titulo": "ILIA 2026: solo el 12,7% de las empresas colombianas ha incorporado IA en sus procesos productivos",
+      "resumen": "El Índice Latinoamericano de Inteligencia Artificial 2026 reveló que apenas el 12,7% de las empresas colombianas usa IA en sus procesos, y que en formación de expertos el país obtuvo 19,6 sobre 100, su registro más bajo en el índice. El dato contrasta con el alto uso individual reportado previamente, evidenciando una brecha profunda entre el uso personal y la integración empresarial.",
+      "url": "https://ecosistemastartup.com/colombia-solo-127-de-empresas-usa-ia-segun-ilia-2026/",
+      "fuente": "Ecosistema Startup / ILIA",
+      "fecha": "2026-12-01",
+      "tags": ["Colombia tech"]
+    },
     {
       "id": "maro-multi-agent-rag-noviembre-2026",
       "titulo": "MARO: sistema multiagente RAG para informes de política pública obtiene respuestas más completas que RAG clásico",
