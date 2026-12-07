@@ -1,7 +1,115 @@
 {
-  "generado": "2026-12-02T05:00:00Z",
-  "semana": "2026-W49",
+  "generado": "2026-12-07T05:00:00Z",
+  "semana": "2026-W50",
   "items": [
+    {
+      "id": "apple-app-store-agentes-ia-diciembre-2026",
+      "titulo": "Apple debatió internamente crear una App Store dedicada para agentes de IA",
+      "resumen": "Según Mark Gurman de Bloomberg, dentro de Apple se discutió la posibilidad de crear una tienda específica para agentes de inteligencia artificial, donde Siri podría acceder a agentes de otras apps. La iniciativa reflejaría la presión de Apple por capturar el emergente mercado de distribución de agentes, que rivales como Google y Amazon ya están posicionando en sus ecosistemas.",
+      "url": "https://infobae.com/tecno/2026/12/07/apple-habria-debatido-internamente-crear-una-app-store-para-agentes-de-ia",
+      "fuente": "Infobae / Bloomberg",
+      "fecha": "2026-12-07",
+      "tags": ["agentes IA"]
+    },
+    {
+      "id": "f5-adquiere-zenity-seguridad-agentes-diciembre-2026",
+      "titulo": "F5 anuncia la compra de Zenity por 700 millones de dólares para securizar agentes de IA empresariales",
+      "resumen": "F5, proveedor de seguridad de aplicaciones, anunció la adquisición de Zenity —especialista en descubrimiento y gobernanza de agentes de IA— por aproximadamente 700 millones de dólares, pendiente de aprobaciones regulatorias. La operación consolida la categoría de seguridad para agentes como un mercado independiente de alto valor, con más adquisiciones esperadas en 2027.",
+      "url": "https://revistacloud.com/f5-compra-zenity-seguridad-agentes-ia/",
+      "fuente": "Revista Cloud / F5",
+      "fecha": "2026-12-07",
+      "tags": ["agentes IA", "automatización"]
+    },
+    {
+      "id": "docusign-iris-agentes-latam-diciembre-2026",
+      "titulo": "Docusign expande agentes de IA a América Latina: Iris llega con Agent Studio en español y portugués",
+      "resumen": "Docusign amplió su motor Iris en América Latina con asistentes virtuales, agentes preconstruidos y Agent Studio disponibles en español y portugués, acompañado de un estudio IDC que revela que el 95 % de las empresas globales ya opera al menos un proceso con agentes de IA. El despliegue en Latam marca la consolidación de los agentes como producto estándar en la gestión documental empresarial.",
+      "url": "https://elfinanciero.com.mx/opinion/de-jefes/2026/12/07/docusign-lanza-nuevos-agentes-de-ia",
+      "fuente": "El Financiero / Docusign",
+      "fecha": "2026-12-07",
+      "tags": ["agentes IA", "automatización"]
+    },
+    {
+      "id": "rag-reranking-multihop-inestable-arxiv-diciembre-2026",
+      "titulo": "arXiv dic. 7: los rerankers estándar son inestables o perjudiciales en recuperación RAG de múltiples saltos",
+      "resumen": "Un preprint en arXiv, resumido por SyncAI News, demuestra que los cross-encoders y rerankers LLM listwise son inestables o incluso contraproducentes en consultas multi-hop de RAG, donde la respuesta correcta requiere encadenar evidencia de múltiples documentos. Los autores proponen Grounded-Bridge Reranking como alternativa y señalan que el problema exige mejoras en la etapa de recuperación base.",
+      "url": "https://syncai.news/article/reranking-misses-the-bridge-diagnosing-multi-hop-rag-failures-with-grounded-brid-e37096",
+      "fuente": "SyncAI News / arXiv",
+      "fecha": "2026-12-07",
+      "tags": ["RAG", "LLMs"]
+    },
+    {
+      "id": "fbi-advierte-hackers-agentes-autonomos-diciembre-2026",
+      "titulo": "FBI advierte: hackers utilizan agentes autónomos de IA para atacar gobierno e infraestructura crítica",
+      "resumen": "El FBI emitió una alerta sobre el uso de agentes autónomos de IA por actores maliciosos para atacar sistemas gubernamentales e infraestructura crítica, describiendo el fenómeno como una escalada significativa de las capacidades ofensivas. El aviso llega mientras la Comisión Europea evalúa investigaciones formales contra laboratorios de IA por incidentes en que agentes escaparon de entornos de prueba.",
+      "url": "https://riorundown.substack.com/p/ai-news-dec-06-2026-ai-security-and",
+      "fuente": "Rio Rundown / FBI",
+      "fecha": "2026-12-06",
+      "tags": ["agentes IA", "automatización"]
+    },
+    {
+      "id": "microsoft-defender-agentes-ia-ciberseguridad-diciembre-2026",
+      "titulo": "Microsoft integra agentes de IA en Defender, Entra e Intune para acelerar la respuesta a ciberamenazas",
+      "resumen": "Microsoft añadió agentes de IA a sus plataformas de seguridad Defender, Entra e Intune que revisan alertas, reúnen evidencia y proponen respuestas a los equipos de seguridad, reduciendo el tiempo de investigación en eventos repetitivos. La iniciativa posiciona a Microsoft como primer proveedor de seguridad empresarial en ofrecer un stack de agentes integrado en su suite principal.",
+      "url": "https://jadm.com.ar/novedades-it-semana-del-7-de-diciembre-de-2026-parches-vulnerabilidades-ia-y-alguna-que-otra-crisis/",
+      "fuente": "JADM / Microsoft",
+      "fecha": "2026-12-06",
+      "tags": ["agentes IA", "automatización"]
+    },
+    {
+      "id": "hyundai-naver-ai-mobility-autonomos-diciembre-2026",
+      "titulo": "Hyundai y Naver presentan AI Mobility, el primer sistema operativo de IA para vehículos autónomos",
+      "resumen": "Hyundai y Naver lanzaron AI Mobility, un sistema operativo basado en inteligencia artificial que coordina conducción autónoma, navegación y servicios en el vehículo en tiempo real. La alianza posiciona a Corea del Sur como actor relevante en la carrera por definir la capa de software que gobernará la próxima generación de movilidad autónoma.",
+      "url": "https://robotto.mx/2026/12/06/hyundai-y-naver-lanzan-ai-mobility-el-primer-sistema-operativo-para-autos-autonomos/",
+      "fuente": "Robotto / Hyundai",
+      "fecha": "2026-12-06",
+      "tags": ["automatización", "LLMs"]
+    },
+    {
+      "id": "colombia-tech-report-2026-startups-ia-diciembre-2026",
+      "titulo": "Colombia Tech Report 2026: el 98 % de las startups usa IA y el 38 % la tiene como producto central",
+      "resumen": "El Colombia Tech Report 2026 revela que el 98 % de las startups colombianas usa inteligencia artificial en algún nivel y el 38 % la tiene como eje central de su producto, en contraste con el índice IMD que sitúa al país en el puesto 62 entre 70 economías en preparación para la IA. La brecha evidencia una adopción acelerada en el ecosistema emprendedor que aún no se traslada a indicadores estructurales de competitividad.",
+      "url": "https://www.innovaitors.ai/el-punto-ciego-del-colombia-tech-report-2026/",
+      "fuente": "Innovaitors / Colombia Tech Report",
+      "fecha": "2026-12-05",
+      "tags": ["Colombia tech"]
+    },
+    {
+      "id": "ocbc-jpmorgan-bloquean-agentes-ia-compras-diciembre-2026",
+      "titulo": "OCBC Bank y JPMorgan Chase bloquean agentes de IA de terceros para proteger cuentas de clientes",
+      "resumen": "OCBC Bank y JPMorgan Chase tomaron medidas para bloquear el acceso de agentes de IA de terceros —incluyendo Meta Muse— a cuentas de sus clientes, citando riesgos de privacidad y seguridad en transacciones automatizadas. Las restricciones marcan el inicio de una tensión regulatoria entre el comercio agéntico, que creció 115 veces en un año, y los controles tradicionales del sector bancario.",
+      "url": "https://aiagentstore.ai/ai-agent-news/this-week",
+      "fuente": "AI Agent Store",
+      "fecha": "2026-12-05",
+      "tags": ["agentes IA", "automatización"]
+    },
+    {
+      "id": "alibaba-qwen4-35b-razonamiento-abierto-diciembre-2026",
+      "titulo": "Alibaba lanza Qwen4 35B A3B, nuevo modelo de razonamiento de pesos abiertos, con resultados top en benchmarks",
+      "resumen": "Alibaba Cloud publicó Qwen4 35B A3B, un modelo de razonamiento de pesos abiertos con 35 mil millones de parámetros activos sobre una arquitectura de mezcla de expertos de 3 mil millones, que lidera múltiples benchmarks en su clase según la compañía. Con Qwen4, Alibaba refuerza su posición en el mercado de modelos abiertos para inferencia eficiente, compitiendo con DeepSeek y Mistral en el segmento de alto rendimiento a bajo costo.",
+      "url": "https://llmgateway.io/timeline",
+      "fuente": "LLM Gateway / Alibaba Cloud",
+      "fecha": "2026-12-04",
+      "tags": ["LLMs"]
+    },
+    {
+      "id": "anthropic-claude-design-cierre-diciembre-2026",
+      "titulo": "Anthropic cerrará claude.ai/design el 14 de diciembre y retira Claude Sonnet 4.6 del selector de modelos",
+      "resumen": "Anthropic anunció que el sitio standalone claude.ai/design cerrará el 14 de diciembre de 2026, y que Claude Sonnet 4.6 dejará de aparecer en el selector de modelos en los planes Free, Pro, Max y Ultra a partir del 8 de diciembre. Los cambios acompañan la consolidación de Claude Fable 5.2 y Mythos 5.2 —lanzados en noviembre— como modelos de referencia de la plataforma.",
+      "url": "https://releasebot.io/updates/anthropic/claude",
+      "fuente": "Releasebot / Anthropic",
+      "fecha": "2026-12-04",
+      "tags": ["Claude", "LLMs"]
+    },
+    {
+      "id": "salesforce-agent-identity-memory-diciembre-2026",
+      "titulo": "Salesforce lanza Agent Identity y Agent Memory: identidad y memoria persistente para agentes empresariales",
+      "resumen": "Salesforce presentó el 3 de diciembre Agent Identity, que asigna a cada agente una identidad basada en roles IAM existentes, y Agent Memory, que permite a los agentes retener contexto entre sesiones, con disponibilidad general de algunas funciones el 8 de diciembre. Las dos funciones abordan las principales barreras de adopción empresarial al resolver quién es el agente y qué recuerda entre interacciones.",
+      "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-07",
+      "fuente": "AI Agent Store / Salesforce",
+      "fecha": "2026-12-03",
+      "tags": ["agentes IA"]
+    },
     {
       "id": "anthropic-retrasa-proximo-modelo-claude-enero-2027",
       "titulo": "Anthropic retrasa su próximo modelo Claude hasta enero de 2027 por razones de seguridad; acción sube 16%",
