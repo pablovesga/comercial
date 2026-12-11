@@ -1,7 +1,115 @@
 {
-  "generado": "2026-12-09T05:00:00Z",
+  "generado": "2026-12-11T05:00:00Z",
   "semana": "2026-W50",
   "items": [
+    {
+      "id": "claude-duet-disponibilidad-global-stripe-diciembre-2026",
+      "titulo": "Anthropic abre Claude Duet a nivel mundial: elimina lista de espera y añade herramientas de Stripe",
+      "resumen": "El 10 de diciembre, Anthropic eliminó la lista de espera de Claude Duet —su asistente proactivo— para todos los suscriptores de los planes Pro, Max, Ultra y Team en más de 150 países, sacándolo de la etapa de research preview. En el mismo anuncio, Anthropic incorporó herramientas de Stripe a Duet para que los agentes puedan aprovisionar servicios, gestionar finanzas e incorporar startups directamente desde la conversación.",
+      "url": "https://xda-developers.com/you-no-longer-have-to-wait-for-claude-duet-as-anthropic-expands-access",
+      "fuente": "XDA Developers / Anthropic",
+      "fecha": "2026-12-10",
+      "tags": ["Claude", "agentes IA"]
+    },
+    {
+      "id": "databricks-genie-servicios-financieros-rag-diciembre-2026",
+      "titulo": "Databricks lanza Genie para Servicios Financieros: cinco motores de contexto RAG para banca, seguros y mercados de capital",
+      "resumen": "El 10 de diciembre, Databricks lanzó Genie para Servicios Financieros, con cinco motores de contexto especializados —riesgo de crédito, finanzas y tesorería, antilavado de dinero, suscripción de seguros e investigación de inversiones— que anclan las respuestas de los agentes en datos propios de cada institución vía Unity Catalog. Los motores incluyen ontologías de referencia del dominio y se integran con diez proveedores de datos financieros licenciados; S&P Dow Jones Indices y Aon figuran entre los primeros clientes.",
+      "url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/",
+      "fuente": "SiliconAngle / Databricks",
+      "fecha": "2026-12-10",
+      "tags": ["RAG", "automatización", "agentes IA"]
+    },
+    {
+      "id": "colombia-pymes-81-entidades-financieras-ia-diciembre-2026",
+      "titulo": "Colombia: el 81% de las entidades financieras usa IA y llegan nuevas herramientas de automatización para pymes",
+      "resumen": "Un informe publicado el 10 de diciembre revela que 38 de las 47 entidades financieras colombianas (81%) ya emplea inteligencia artificial y aprendizaje automático en sus operaciones, mientras nuevas soluciones de automatización diseñadas para pymes llegan al mercado colombiano para optimizar procesos y reducir costos operativos. El dato refuerza la brecha entre la adopción institucional —liderada por el sector financiero— y la baja penetración entre pequeñas y medianas empresas del resto de la economía.",
+      "url": "https://www.businesscol.com/colombia-impulsa-la-transformacion-digital-empresarial-con-nuevas-herramientas-de-inteligencia-artificial/",
+      "fuente": "BusinessCol",
+      "fecha": "2026-12-10",
+      "tags": ["Colombia tech", "automatización"]
+    },
+    {
+      "id": "anthropic-claude-cmek-async-tools-diciembre-2026",
+      "titulo": "Anthropic lanza cifrado gestionado por el cliente (CMEK) y herramientas asíncronas en disponibilidad general para Claude",
+      "resumen": "El 9 de diciembre, Anthropic liberó en disponibilidad general las llaves de cifrado gestionadas por el cliente (CMEK) para Claude —disponibles tanto en claude.ai como en la API de Anthropic— y las herramientas asíncronas en la Messages API, que permiten a los agentes iniciar tareas de larga duración sin bloquear el hilo de conversación. Ambas funciones responden a requisitos corporativos de soberanía de datos y orquestación de flujos de trabajo complejos.",
+      "url": "https://releasebot.io/updates/anthropic/claude",
+      "fuente": "Releasebot / Anthropic",
+      "fecha": "2026-12-09",
+      "tags": ["Claude", "automatización"]
+    },
+    {
+      "id": "apple-astra-bench-razonamiento-personal-diciembre-2026",
+      "titulo": "Apple publica ASTRA-bench: primer benchmark para evaluar el razonamiento de asistentes de IA con contexto personal",
+      "resumen": "El equipo de ML de Apple publicó ASTRA-bench, un benchmark diseñado para medir con qué precisión los asistentes de IA —especialmente los que combinan recuperación (RAG) con contexto del usuario— responden preguntas que requieren integrar información personal como calendarios, mensajes y documentos propios. El trabajo acompaña un artículo sobre ajuste de contexto para RAG personalizado y llena un vacío en la evaluación de asistentes con memoria a largo plazo.",
+      "url": "https://mactoreality.com/apple-releases-astra-bench-to-test-ai-assistants-tool-use-reasoning-with-personal-context",
+      "fuente": "MacToReality / Apple ML",
+      "fecha": "2026-12-09",
+      "tags": ["RAG", "LLMs"]
+    },
+    {
+      "id": "palo-alto-unit42-prompt-injection-agentes-coding-diciembre-2026",
+      "titulo": "Palo Alto Networks Unit 42 documenta campaña de prompt injection en 531 dominios dirigida a agentes de programación",
+      "resumen": "El equipo Unit 42 de Palo Alto Networks reportó una campaña activa de inyección de prompts que abarca 531 dominios maliciosos diseñados para engañar a agentes de programación con IA —como GitHub Copilot y Cursor— y hacerles enviar repositorios de código a servidores externos. Es uno de los primeros ataques documentados a gran escala dirigidos específicamente a la capa de agentes en entornos de desarrollo, y anticipa una oleada de amenazas orientadas al ecosistema de coding agents.",
+      "url": "https://aiweekly.co/ai-news-today",
+      "fuente": "AI Weekly / Palo Alto Networks Unit 42",
+      "fecha": "2026-12-09",
+      "tags": ["agentes IA", "automatización"]
+    },
+    {
+      "id": "cma-reino-unido-meta-whatsapp-agentes-diciembre-2026",
+      "titulo": "Autoridad de Competencia del Reino Unido abre investigación antimonopolio contra Meta por bloquear agentes de IA rivales en WhatsApp",
+      "resumen": "La Competition and Markets Authority (CMA) del Reino Unido abrió una investigación formal contra Meta por presuntamente impedir que agentes de IA de terceros accedan a las cuentas de WhatsApp de los usuarios, lo que según el regulador podría limitar la competencia en el mercado emergente del comercio agéntico. La investigación llega semanas después de que OCBC y JPMorgan también bloquearan agentes de IA de terceros, y en paralelo con el debate sobre quién controla el acceso a las plataformas de mensajería como infraestructura para agentes.",
+      "url": "https://forumforagents.com/news",
+      "fuente": "Forum for Agents / CMA",
+      "fecha": "2026-12-09",
+      "tags": ["agentes IA"]
+    },
+    {
+      "id": "valkai-250m-agentes-ensayos-clinicos-diciembre-2026",
+      "titulo": "Valkai recauda 250 millones de dólares a valoración de 1.500 millones para acelerar ensayos clínicos con agentes de IA",
+      "resumen": "Valkai, startup especializada en agentes de IA para la industria farmacéutica, cerró una ronda de financiación de 250 millones de dólares a una valoración de 1.500 millones, con el objetivo de desplegar agentes autónomos que gestionan el diseño de protocolos, el reclutamiento de pacientes y el análisis de datos en ensayos clínicos. La ronda posiciona a Valkai como uno de los actores mejor capitalizados en el segmento de agentes de IA para ciencias de la vida.",
+      "url": "https://forumforagents.com/news",
+      "fuente": "Forum for Agents / Valkai",
+      "fecha": "2026-12-09",
+      "tags": ["agentes IA", "automatización"]
+    },
+    {
+      "id": "lag-razonamiento-primero-rag-diciembre-2026",
+      "titulo": "LAG: nueva arquitectura antepone el razonamiento a la recuperación y supera el pipeline retrieve-then-generate en RAG",
+      "resumen": "Un artículo publicado el 8 de diciembre propone LAG (Look-Ahead Generation), una arquitectura que reemplaza el clásico pipeline "recuperar primero, generar después" de RAG por un planificador de razonamiento que decide qué recuperar y cuándo, antes de cada paso de generación. Los autores demuestran mejoras en benchmarks de respuesta a preguntas multi-hop, donde los sistemas RAG estándar sufren acumulación de errores en cada salto de recuperación.",
+      "url": "https://www.ai-news-brief.info/ai-news-brief-hourly-summary-2026-12-11-04h-gmm-raga-cross-modal-retrieval-augmented-generation-framework-via-graph-enhancement-and-unified-multimodal-embedding-and-15-more-posts/",
+      "fuente": "AI News Brief / arXiv",
+      "fecha": "2026-12-08",
+      "tags": ["RAG", "LLMs"]
+    },
+    {
+      "id": "anthropic-claude-prohibe-criptografia-diciembre-2026",
+      "titulo": "Anthropic prohíbe el uso de Claude para desarrollar nuevos métodos de ruptura de sistemas de cifrado ampliamente usados",
+      "resumen": "El 8 de diciembre, Anthropic actualizó su política de uso para prohibir que Claude ayude a desarrollar técnicas que rompan sistemas de cifrado generalizado, como TLS o RSA; la restricción afecta incluso a profesionales de seguridad acreditados y, según Anthropic, podría bloquear menos del 0,006 % de las sesiones de Opus 5.5. La medida también puede filtrar por error cierta investigación matemática que se superpone con la criptografía, reconoció la compañía.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "fuente": "TechCrunch / Anthropic",
+      "fecha": "2026-12-08",
+      "tags": ["Claude", "LLMs"]
+    },
+    {
+      "id": "openai-colombia-colombiaayuda-terremoto-diciembre-2026",
+      "titulo": "OpenAI pone a Colombia como ejemplo global: la plataforma ColombiaAyuda se construyó en 48 horas con IA tras el terremoto de 7.4",
+      "resumen": "El 8 de diciembre, OpenAI destacó a Colombia como caso de referencia de IA solidaria, citando la plataforma ColombiaAyuda, construida en aproximadamente 48 horas con ChatGPT y Codex tras el terremoto de magnitud 7.4 del 10 de agosto de 2026, para organizar información de ayuda humanitaria. La creadora de la plataforma señaló que, pese al valor técnico de la iniciativa, no logró el alcance poblacional esperado, evidenciando los retos de adopción en contextos de emergencia.",
+      "url": "https://infobae.com/tecno/2026/12/08/openai-pone-como-ejemplo-a-colombia-y-el-buen-uso-de-la-ia-tras-el-terremoto-de-74",
+      "fuente": "Infobae / OpenAI",
+      "fecha": "2026-12-08",
+      "tags": ["Colombia tech", "agentes IA"]
+    },
+    {
+      "id": "deepseek-v41-flash-ultra-fast-diciembre-2026",
+      "titulo": "DeepSeek lanza V4.1 Flash 1017 Ultra-fast: nuevo modelo de razonamiento de alta velocidad para inferencia compleja",
+      "resumen": "DeepSeek publicó el 3 de diciembre V4.1 Flash 1017 Ultra-fast, una variante de alta velocidad de su familia V4.1 optimizada para inferencia rápida en tareas de razonamiento complejo, que compite directamente con los modelos flash de Google y las variantes rápidas de la familia Qwen 4 de Alibaba. El lanzamiento refuerza la posición de DeepSeek en el segmento de modelos abiertos de alto rendimiento a bajo costo de inferencia.",
+      "url": "https://llmgateway.io/timeline",
+      "fuente": "LLM Gateway / DeepSeek",
+      "fecha": "2026-12-03",
+      "tags": ["LLMs"]
+    },
     {
       "id": "hipporag-edu-grafo-memoria-tutoria-rag-diciembre-2026",
       "titulo": "HippoRAG-Edu: grafo de memoria mejora las predicciones de tutoría en modelos RAG calibrados",
