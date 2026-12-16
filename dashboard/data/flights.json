@@ -1,79 +1,10 @@
 {
-  "generado": "2026-12-08T23:53:54.272211+00:00",
+  "generado": "2026-12-16T06:18:41.160645+00:00",
   "ruta": "BOG ↔ MDE",
   "pasajeros": "2 adultos + 2 niños",
   "filtro_horario": false,
-  "error": "Todos los intentos fallaron para BOG->MDE",
+  "error": "Todos los intentos fallaron para BOG->MDETodos los intentos fallaron para MDE->BOG",
   "ida": null,
-  "retorno": {
-    "fecha": "2026-12-08",
-    "restriccion": null,
-    "total_encontrados": 9,
-    "vuelos": [
-      {
-        "aerolinea": "Avianca",
-        "salida": "22:40",
-        "llegada": "23:40",
-        "precio_4pax": 1402960,
-        "precio_adulto_aprox": 519615
-      },
-      {
-        "aerolinea": "Avianca",
-        "salida": "21:45",
-        "llegada": "22:45",
-        "precio_4pax": 1542200,
-        "precio_adulto_aprox": 571185
-      },
-      {
-        "aerolinea": "LATAM",
-        "salida": "19:55",
-        "llegada": "21:00",
-        "precio_4pax": 2225020,
-        "precio_adulto_aprox": 824081
-      },
-      {
-        "aerolinea": "Avianca",
-        "salida": "20:55",
-        "llegada": "21:50",
-        "precio_4pax": 2742420,
-        "precio_adulto_aprox": 1015711
-      },
-      {
-        "aerolinea": "LATAM",
-        "salida": "21:40",
-        "llegada": "22:45",
-        "precio_4pax": 3029460,
-        "precio_adulto_aprox": 1122022
-      },
-      {
-        "aerolinea": "LATAM",
-        "salida": "22:40",
-        "llegada": "23:45",
-        "precio_4pax": 3029460,
-        "precio_adulto_aprox": 1122022
-      },
-      {
-        "aerolinea": "LATAM",
-        "salida": "23:25",
-        "llegada": "00:30",
-        "precio_4pax": 3029460,
-        "precio_adulto_aprox": 1122022
-      },
-      {
-        "aerolinea": "JetSMART",
-        "salida": "22:42",
-        "llegada": "23:45",
-        "precio_4pax": 3142500,
-        "precio_adulto_aprox": 1163889
-      },
-      {
-        "aerolinea": "Avianca",
-        "salida": "21:05",
-        "llegada": "22:05",
-        "precio_4pax": 4115920,
-        "precio_adulto_aprox": 1524415
-      }
-    ]
-  },
+  "retorno": null,
   "mejor_combinacion": null
 }
