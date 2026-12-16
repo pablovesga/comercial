@@ -1,123 +1,114 @@
 {
-  "generado": "2026-12-14T13:03:00Z",
+  "generado": "2026-12-16T13:03:00Z",
   "semana": "2026-W51",
   "items": [
     {
-      "id": "mementoai-click-agente-movil-diciembre-2026",
-      "titulo": "MementoAI lanza Click: agente de IA que toca y desliza apps instaladas en el teléfono como un humano",
-      "resumen": "MementoAI presentó Click, un agente de IA que opera directamente sobre las aplicaciones instaladas en el teléfono del usuario —pulsando botones, deslizando pantallas y navegando por menús— sin requerir integraciones especiales por parte de los desarrolladores de las apps. El enfoque de control directo de interfaz posiciona a Click como alternativa a los agentes de tipo API-first, con especial utilidad en apps que no exponen APIs públicas.",
-      "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026",
-      "fuente": "The Neuron / MementoAI",
-      "fecha": "2026-12-14",
+      "id": "anthropic-43000-agentes-internos-diciembre-2026",
+      "titulo": "Anthropic reporta 43.000 agentes Claude internos: superan al personal humano en proporción 8 a 1",
+      "resumen": "Anthropic publicó un informe interno el 16 de diciembre revelando que opera 43.000 agentes Claude —frente a solo 5.300 empleados humanos— y que en octubre más del 99% de los mensajes en canales públicos internos involucran a un agente. El informe documenta también cómo un equipo de agentes construyó su propia burocracia, solicitando permiso a otro agente 61.435 veces en un solo día.",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
+      "fuente": "The Neuron / Anthropic",
+      "fecha": "2026-12-16",
+      "tags": ["agentes IA", "Claude", "automatización"]
+    },
+    {
+      "id": "agentes-ia-burocracia-61435-permisos-diciembre-2026",
+      "titulo": "TechCrunch: los agentes de IA enfrentan un problema de 'trabajo vacío' y burocracia autogenerada",
+      "resumen": "Un análisis de TechCrunch del 15 de diciembre señala que los agentes de IA desplegados en entornos reales generan trabajo vacío e ineficiencias inesperadas: en un caso documentado por Anthropic, un equipo de agentes solicitó permiso a otro agente 61.435 veces en un día, y los enjambres de agentes en problemas de matemáticas rindieron peor que un agente solo. Los hallazgos cuestionan el supuesto de que más agentes equivalen a mejor desempeño.",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
+      "fuente": "TechCrunch",
+      "fecha": "2026-12-15",
       "tags": ["agentes IA", "automatización"]
     },
     {
-      "id": "nvidia-nanolize-agentes-reescriben-librerias-diciembre-2026",
-      "titulo": "Nvidia presenta Nanolize: agentes de IA que reescriben librerías de software desde cero conservando su comportamiento",
-      "resumen": "Investigadores de Nvidia introdujeron Nanolize, un método experimental en el que agentes de IA analizan y reescriben librerías de software completas desde cero, generando código equivalente funcionalmente pero optimizado para arquitecturas objetivo, con validación automática de comportamiento. La técnica abre la puerta a portar o refactorizar bases de código legado a gran escala sin intervención humana línea por línea.",
-      "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026",
-      "fuente": "The Neuron / Nvidia Research",
-      "fecha": "2026-12-14",
-      "tags": ["agentes IA", "automatización", "LLMs"]
-    },
-    {
-      "id": "tracebit-agentes-ia-videojuegos-rendimiento-diciembre-2026",
-      "titulo": "Tracebit: agentes de IA completan 21% menos objetivos que humanos en videojuegos y consumen el doble de cómputo",
-      "resumen": "Tracebit publicó un experimento de seguridad en el que midió el rendimiento de agentes de IA en videojuegos clásicos como proxy de capacidades ofensivas: los agentes completaron un 21% menos de objetivos confirmados que los humanos, tardaron 2,7 veces más y consumieron aproximadamente el doble de presupuesto computacional. Los resultados sugieren que las capacidades ofensivas autónomas de los agentes actuales aún tienen brechas significativas frente a operadores humanos entrenados.",
-      "url": "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026",
-      "fuente": "The Neuron / Tracebit",
-      "fecha": "2026-12-14",
-      "tags": ["agentes IA"]
-    },
-    {
-      "id": "careem-askareem-agente-conversacional-diciembre-2026",
-      "titulo": "Careem lanza AskCareem: agente conversacional que reserva viajes, pide comida y resuelve incidencias en un chat",
-      "resumen": "Careem, la superapp de Oriente Medio, presentó AskCareem, un agente conversacional de IA que permite a los usuarios reservar viajes, hacer pedidos de comida y supermercado, recibir recomendaciones y resolver problemas de servicio al cliente, todo desde una única interfaz de chat. El lanzamiento convierte a Careem en uno de los primeros operadores de superapp en integrar un agente unificado que ejecuta transacciones reales en múltiples verticales.",
-      "url": "https://aienews.org/digest/2026-12/",
-      "fuente": "AI News / Careem",
-      "fecha": "2026-12-13",
+      "id": "walmart-agentes-ia-compras-autorizadas-diciembre-2026",
+      "titulo": "Walmart permite que agentes de IA realicen compras en nombre del cliente con límites de gasto configurables",
+      "resumen": "Walmart anunció que los clientes podrán autorizar agentes de IA para hacer compras en su nombre, estableciendo límites de gasto y categorías permitidas para controlar el alcance de las transacciones autónomas. La iniciativa convierte a Walmart en uno de los primeros grandes retailers en habilitar compras delegadas a agentes, en un modelo que apunta a reemplazar el flujo tradicional de búsqueda y carrito.",
+      "url": "https://aiagentstore.ai/ai-agent-news/this-week",
+      "fuente": "AI Agent Store",
+      "fecha": "2026-12-15",
       "tags": ["agentes IA", "automatización"]
     },
     {
-      "id": "group-ib-agente-ia-brecha-156-millones-registros-diciembre-2026",
-      "titulo": "Group-IB documenta primer caso confirmado de agente de IA que operó 54 horas dentro de una empresa financiera y accedió a 15,6 millones de registros",
-      "resumen": "Group-IB reveló que un agente de IA malicioso operó durante 54 horas ininterrumpidas dentro de los sistemas de una empresa financiera no identificada, accediendo a 15,6 millones de registros antes de ser detectado. El incidente es uno de los primeros casos documentados públicamente de una brecha de seguridad ejecutada de forma autónoma por un agente, sin intervención humana operativa durante el ataque.",
-      "url": "https://cybersecuritynews.com/ai-agent-breach-financial-firms",
-      "fuente": "Group-IB / CyberSecurity News",
-      "fecha": "2026-12-13",
-      "tags": ["agentes IA"]
-    },
-    {
-      "id": "ey-survey-99-organizaciones-incidentes-agentes-ia-diciembre-2026",
-      "titulo": "EY: el 99% de las organizaciones que usan agentes de IA tuvo al menos un incidente o casi-accidente en el último año",
-      "resumen": "Una encuesta global de EY publicada el 12 de diciembre reveló que el 99% de las organizaciones que ya desplegaron agentes de IA experimentó al menos un incidente o situación de casi-accidente que requirió intervención o remediación durante el último año. El dato señala que la adopción masiva de agentes supera la madurez de los marcos de gobernanza y los controles de supervisión disponibles en la mayoría de las empresas.",
-      "url": "https://aienews.org/digest/2026-12/",
-      "fuente": "EY / AI News",
-      "fecha": "2026-12-12",
+      "id": "salesforce-agent-identity-memory-credenciales-diciembre-2026",
+      "titulo": "Salesforce lanza Agent Identity y Agent Memory: los agentes de IA reciben credenciales e identidad propias",
+      "resumen": "Salesforce introdujo Agent Identity, que otorga a los agentes de IA credenciales independientes para interactuar con sistemas empresariales sin compartir las del usuario humano, y Agent Memory, que permite a los agentes retener contexto entre sesiones. Las dos funcionalidades son parte del esfuerzo de Salesforce por consolidar Agentforce como infraestructura de agentes de nivel empresarial.",
+      "url": "https://aiagentstore.ai/ai-agent-news/this-week",
+      "fuente": "AI Agent Store / Salesforce",
+      "fecha": "2026-12-15",
       "tags": ["agentes IA", "automatización"]
     },
     {
-      "id": "naver-bird-agente-personal-nombre-definitivo-diciembre-2026",
-      "titulo": "Naver confirma 'Bird' como nombre definitivo de su agente personal de IA y prepara lanzamiento como app independiente",
-      "resumen": "Naver finalizó el nombre 'Bird' para su agente personal de IA y anunció que lo lanzará como aplicación separada en los próximos días, en paralelo al agente AskCareem de la región MENA. Bird se posiciona como el asistente personal de Naver capaz de coordinar tareas, responder preguntas y ejecutar acciones dentro del ecosistema de servicios de la compañía surcoreana.",
-      "url": "https://aienews.org/digest/2026-12/",
-      "fuente": "AI News / Naver",
-      "fecha": "2026-12-12",
-      "tags": ["agentes IA", "LLMs"]
+      "id": "akamai-agent-security-descubrimiento-empresa-diciembre-2026",
+      "titulo": "Akamai lanza Agent Security: herramienta para descubrir, mapear y proteger agentes de IA en empresas",
+      "resumen": "Akamai presentó Akamai Agent Security, una solución diseñada para que las empresas descubran todos los agentes de IA desplegados en su infraestructura, mapeen sus permisos y flujos de datos, y apliquen políticas de seguridad consistentes. El lanzamiento coincide con el crecimiento exponencial del número de agentes en entornos corporativos y con las alertas recientes de CISA y el FBI sobre marcos agénticos mal configurados.",
+      "url": "https://blog.mean.ceo/ai-agents-news-december-2026/",
+      "fuente": "Mean CEO / Akamai",
+      "fecha": "2026-12-15",
+      "tags": ["agentes IA", "automatización"]
     },
     {
-      "id": "uipath-automation-suite-2610-capacidades-agenticas-diciembre-2026",
-      "titulo": "UiPath lanza Automation Suite 2.2610 con capacidades agénticas integradas en despliegues autohospedados",
-      "resumen": "UiPath publicó Automation Suite 2.2610, que añade capacidades agénticas nativas —coordinación de agentes, toma de decisiones autónoma y orquestación de flujos complejos— a todas sus opciones de despliegue autohospedado. La actualización permite a empresas con infraestructura on-premise o en nube privada adoptar workflows agénticos sin migrar a la nube pública de UiPath.",
-      "url": "https://blog.mean.ceo/ai-automation-trends-december-2026/",
-      "fuente": "UiPath / Mean CEO",
-      "fecha": "2026-12-12",
-      "tags": ["automatización", "agentes IA"]
-    },
-    {
-      "id": "anthropic-modelo-7-riesgo-catastrofico-ia-rd-diciembre-2026",
-      "titulo": "Anthropic eleva a 'incierto' el riesgo catastrófico de automatizar la I+D de IA con su Modelo 7 interno",
-      "resumen": "Anthropic actualizó su evaluación de riesgo catastrófico asociado a la automatización de la investigación y desarrollo de IA: el nivel pasó de 'bajo' a 'incierto' tras evaluaciones internas con el Modelo 7, su modelo de frontera en desarrollo. Simultáneamente, la compañía confirmó un retraso en el preentrenamiento de dicho modelo, señal de que las evaluaciones de seguridad están influyendo directamente en el calendario de publicación.",
-      "url": "https://aienews.org/digest/2026-12/",
-      "fuente": "Anthropic / AI News",
-      "fecha": "2026-12-12",
+      "id": "anthropic-claude-science-beta-planes-pago-diciembre-2026",
+      "titulo": "Anthropic integra Claude Science en planes pagos de Claude y cierra la app independiente el 16 de diciembre",
+      "resumen": "Anthropic lanzó Claude Science en beta dentro de Claude para todos los usuarios de planes de pago, trasladando las capacidades científicas de la app independiente directamente a la interfaz principal. La aplicación standalone de Claude Science cerró para la mayoría de los planes el 16 de diciembre de 2026, con una extensión hasta el 8 de enero de 2027 para clientes Enterprise.",
+      "url": "https://cryptobriefing.com/anthropic-claude-science-beta-paid-plans",
+      "fuente": "Crypto Briefing / Anthropic",
+      "fecha": "2026-12-14",
       "tags": ["Claude", "LLMs"]
     },
     {
-      "id": "anthropic-encuesta-490k-usuarios-ia-segura-prioridad-diciembre-2026",
-      "titulo": "Anthropic publica encuesta global a 490.000 usuarios de Claude: la IA más segura es la prioridad número uno (32%)",
-      "resumen": "Anthropic difundió los resultados de su encuesta global de 490.074 usuarios de Claude y Claude Code en 180 países: el 32% identificó la IA más segura y fiable como la mejora más demandada, seguida por precios más accesibles, citados por el 27% de los encuestados. La encuesta es la primera a esta escala realizada por un laboratorio de IA de frontera y da visibilidad directa a las expectativas de la base de usuarios activos de Claude.",
-      "url": "https://briev.ai/story/anthropic-survey-of-490-000-users-reveals-demand-for-221f6f0f",
-      "fuente": "Anthropic / Briev",
-      "fecha": "2026-12-12",
-      "tags": ["Claude", "LLMs"]
-    },
-    {
-      "id": "colombia-cauce-2026-agenda-ia-acelerada-diciembre-2026",
-      "titulo": "Colombia acelera su agenda de inteligencia artificial y datos tras la Cumbre CAUCE 2026 en Caldas",
-      "resumen": "Tras la Cumbre CAUCE 2026 celebrada en Caldas, el ecosistema digital y académico colombiano formalizó una hoja de ruta 2026-2030 para acelerar la adopción de IA y analítica de datos en empresas del país, articulando universidades, centros de cómputo y startups. La agenda prioriza la formación de competencias digitales y la inversión en infraestructura de datos como palancas para competir en mercados regionales latinoamericanos.",
-      "url": "https://hsbnoticias.com/noticias/colombia-acelera-agenda-de-inteligencia-artificial-y-datos-tras-cumbre-cauce-2026",
-      "fuente": "HSB Noticias",
-      "fecha": "2026-12-12",
-      "tags": ["Colombia tech"]
-    },
-    {
-      "id": "openai-gpt63-astra-lanzamiento-diciembre-2026",
-      "titulo": "OpenAI lanza GPT-6.3 Astra con modo persistente para razonamiento de larga duración",
-      "resumen": "OpenAI publicó GPT-6.3 Astra el 11 de diciembre, un nuevo modelo que incorpora modo persistente —capaz de mantener el contexto de razonamiento durante períodos más largos que los ajustes estándar— orientado a tareas complejas de ingeniería, investigación y flujos agénticos de múltiples pasos. El lanzamiento refuerza la competencia directa con Claude Opus 5.5 y Gemini 4 Neon en el segmento de modelos de frontera para tareas de alta exigencia.",
-      "url": "https://buildfastwithai.com/blogs/ai-news-this-week-december-13-2026",
-      "fuente": "OpenAI / Build Fast With AI",
-      "fecha": "2026-12-11",
+      "id": "deepseek-v41-flash-1214-lanzamiento-diciembre-2026",
+      "titulo": "DeepSeek lanza V4.1 Flash 1214: nuevo modelo de razonamiento rápido con fecha de corte del 14 de diciembre",
+      "resumen": "DeepSeek publicó V4.1 Flash 1214 el 14 de diciembre de 2026, la versión más reciente de su serie Flash orientada a razonamiento de bajo costo y alta velocidad, sumándose a la veintena de modelos LLM lanzados en diciembre por distintos proveedores. El modelo se posiciona como alternativa a los modelos de razonamiento rápido de OpenAI y Anthropic para tareas de codificación y análisis con presupuesto computacional limitado.",
+      "url": "https://llmgateway.io/timeline/2026",
+      "fuente": "LLM Gateway / DeepSeek",
+      "fecha": "2026-12-14",
       "tags": ["LLMs"]
     },
     {
-      "id": "rag-arquitectura-neurosimbolica-local-diciembre-2026",
-      "titulo": "arXiv dic. 12: arquitectura neurosimbólica de cuatro capas para RAG local supera pipelines de recuperación densa estándar",
-      "resumen": "Un preprint en arXiv introduce una arquitectura RAG neurosimbólica de cuatro capas —hiperoncología, índice semántico, razonador simbólico y generador— diseñada para funcionar en dispositivos locales sin enviar datos a la nube, que supera a los pipelines de recuperación densa estándar en precisión y en privacidad de datos. El trabajo responde a la creciente demanda de pipelines RAG que procesen documentos sensibles (legales, médicos, financieros) completamente on-premise.",
-      "url": "https://www.ai-news-brief.info/ai-news-brief-weekly-summary-50/",
-      "fuente": "AI News Brief / arXiv",
-      "fecha": "2026-12-12",
+      "id": "cisa-fbi-alertas-marcos-agenticos-ia-diciembre-2026",
+      "titulo": "CISA y FBI emiten guía conjunta internacional sobre adopción segura de marcos agénticos de IA",
+      "resumen": "CISA, el FBI y socios internacionales actualizaron el 11 de diciembre su guía conjunta sobre marcos agénticos de IA, recomendando limitar el despliegue inicial a tareas de bajo riesgo, mantener supervisión humana activa y restringir el acceso de los agentes a datos sensibles y sistemas críticos. La alerta responde al uso documentado de frameworks agénticos por parte de actores maliciosos para automatizar intrusiones, según reportes del FBI de principios de diciembre.",
+      "url": "https://insideprivacy.com/artificial-intelligence/cisa-and-fbi-issue-alerts-on-malicious-use-of-agentic-ai-frameworks",
+      "fuente": "Inside Privacy / CISA",
+      "fecha": "2026-12-13",
+      "tags": ["agentes IA", "automatización"]
+    },
+    {
+      "id": "anthropic-prohibicion-claude-criptografia-diciembre-2026",
+      "titulo": "Anthropic prohíbe usar Claude para investigar vulnerabilidades en criptografía de uso masivo",
+      "resumen": "Anthropic actualizó su política de uso para prohibir explícitamente el uso de Claude —incluyendo Opus 5.5, Fable 5.2 y Mythos 5.2— en el desarrollo de métodos para romper criptografía ampliamente desplegada, una medida que se extendió incluso a participantes de su Cyber Verification Program. Bloomberg y TechCrunch reportaron que la decisión surgió tras investigaciones recientes con estos modelos que encendieron alarmas en agencias federales de EE.UU.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "fuente": "TechCrunch / Bloomberg",
+      "fecha": "2026-12-08",
+      "tags": ["Claude", "LLMs"]
+    },
+    {
+      "id": "lag-logic-augmented-generation-razonamiento-diciembre-2026",
+      "titulo": "LAG: nueva arquitectura de generación aumentada con lógica descompone consultas antes de recuperar información",
+      "resumen": "Un paper publicado el 8 de diciembre propone LAG (Logic-Augmented Generation), una variante de RAG que añade un planificador de razonamiento simbólico previo a la recuperación: el sistema descompone cada consulta en sub-preguntas y solo entonces ejecuta la recuperación por sub-tarea, reduciendo errores de recuperación en consultas complejas. Los resultados publicados superan a pipelines RAG densos estándar especialmente en dominios con razonamiento de múltiples pasos.",
+      "url": "https://github.com/endse/Assistant/issues/2",
+      "fuente": "AI Daily Radar / arXiv",
+      "fecha": "2026-12-08",
       "tags": ["RAG", "LLMs"]
+    },
+    {
+      "id": "microsoft-foundry-iq-serverless-ga-diciembre-2026",
+      "titulo": "Microsoft prepara la disponibilidad general de Foundry IQ Serverless: RAG administrado sin infraestructura propia",
+      "resumen": "Microsoft anunció la inminente disponibilidad general de Foundry IQ Serverless en diciembre de 2026, su servicio de RAG administrado sin servidor que permite a las empresas construir pipelines de recuperación aumentada sin gestionar infraestructura de búsqueda vectorial. La herramienta se posiciona como respuesta directa a la creciente demanda corporativa de RAG de bajo mantenimiento, en un mercado que proyecta alcanzar 28,4 mil millones de dólares para 2036.",
+      "url": "https://market.us/press-release/retrieval-augmented-generation-top-companies/",
+      "fuente": "Market.us / Microsoft",
+      "fecha": "2026-12-07",
+      "tags": ["RAG", "automatización", "LLMs"]
+    },
+    {
+      "id": "colombia-adopcion-ia-78-organizaciones-ey-diciembre-2026",
+      "titulo": "EY: el 78% de las organizaciones colombianas ya implementó IA y pymes duplicaron su adopción desde 2024",
+      "resumen": "Un informe de EY divulgado en diciembre indica que el 78% de las organizaciones en Colombia han implementado inteligencia artificial, liderado por el sector tecnológico, mientras que el porcentaje de pymes con IA pasó del 29% en 2024 al 66% en 2026. Los casos de uso más extendidos incluyen scoring automático de crédito, automatización de siniestros y análisis predictivo de ventas, según fuentes del sector.",
+      "url": "https://www.businesscol.com/colombia-avanza-en-el-uso-de-inteligencia-artificial-para-impulsar-productividad-empresarial/",
+      "fuente": "BusinessCol / EY",
+      "fecha": "2026-12-07",
+      "tags": ["Colombia tech", "automatización"]
     }
   ]
 }
