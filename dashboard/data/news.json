@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-16T13:03:00Z",
-  "semana": "2026-W51",
+  "generado": "2026-12-21T13:10:00Z",
+  "semana": "2026-W52",
   "items": [
     {
       "id": "anthropic-43000-agentes-internos-diciembre-2026",
@@ -9,7 +9,11 @@
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
       "fuente": "The Neuron / Anthropic",
       "fecha": "2026-12-16",
-      "tags": ["agentes IA", "Claude", "automatización"]
+      "tags": [
+        "agentes IA",
+        "Claude",
+        "automatización"
+      ]
     },
     {
       "id": "agentes-ia-burocracia-61435-permisos-diciembre-2026",
@@ -18,7 +22,10 @@
       "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
       "fuente": "TechCrunch",
       "fecha": "2026-12-15",
-      "tags": ["agentes IA", "automatización"]
+      "tags": [
+        "agentes IA",
+        "automatización"
+      ]
     },
     {
       "id": "walmart-agentes-ia-compras-autorizadas-diciembre-2026",
@@ -27,7 +34,10 @@
       "url": "https://aiagentstore.ai/ai-agent-news/this-week",
       "fuente": "AI Agent Store",
       "fecha": "2026-12-15",
-      "tags": ["agentes IA", "automatización"]
+      "tags": [
+        "agentes IA",
+        "automatización"
+      ]
     },
     {
       "id": "salesforce-agent-identity-memory-credenciales-diciembre-2026",
@@ -36,7 +46,10 @@
       "url": "https://aiagentstore.ai/ai-agent-news/this-week",
       "fuente": "AI Agent Store / Salesforce",
       "fecha": "2026-12-15",
-      "tags": ["agentes IA", "automatización"]
+      "tags": [
+        "agentes IA",
+        "automatización"
+      ]
     },
     {
       "id": "akamai-agent-security-descubrimiento-empresa-diciembre-2026",
@@ -45,7 +58,22 @@
       "url": "https://blog.mean.ceo/ai-agents-news-december-2026/",
       "fuente": "Mean CEO / Akamai",
       "fecha": "2026-12-15",
-      "tags": ["agentes IA", "automatización"]
+      "tags": [
+        "agentes IA",
+        "automatización"
+      ]
+    },
+    {
+      "id": "google-a2ui-1-0-gemini-agente-proactivo-diciembre-2026",
+      "titulo": "Google lanza A2UI 1.0 para interfaces de agentes y un agente Gemini proactivo para tareas cotidianas",
+      "resumen": "Google publicó la versión 1.0 de A2UI, un estándar para que los agentes de IA construyan interfaces de usuario, y presentó un agente Gemini proactivo que anticipa tareas del día a día. Según el reporte del 15 de diciembre, ambos anuncios refuerzan la apuesta de Google por agentes integrados en sus productos.",
+      "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-15",
+      "fuente": "AI Agent Store / Google",
+      "fecha": "2026-12-15",
+      "tags": [
+        "agentes IA",
+        "LLMs"
+      ]
     },
     {
       "id": "anthropic-claude-science-beta-planes-pago-diciembre-2026",
@@ -54,7 +82,10 @@
       "url": "https://cryptobriefing.com/anthropic-claude-science-beta-paid-plans",
       "fuente": "Crypto Briefing / Anthropic",
       "fecha": "2026-12-14",
-      "tags": ["Claude", "LLMs"]
+      "tags": [
+        "Claude",
+        "LLMs"
+      ]
     },
     {
       "id": "deepseek-v41-flash-1214-lanzamiento-diciembre-2026",
@@ -63,7 +94,9 @@
       "url": "https://llmgateway.io/timeline/2026",
       "fuente": "LLM Gateway / DeepSeek",
       "fecha": "2026-12-14",
-      "tags": ["LLMs"]
+      "tags": [
+        "LLMs"
+      ]
     },
     {
       "id": "cisa-fbi-alertas-marcos-agenticos-ia-diciembre-2026",
@@ -72,7 +105,22 @@
       "url": "https://insideprivacy.com/artificial-intelligence/cisa-and-fbi-issue-alerts-on-malicious-use-of-agentic-ai-frameworks",
       "fuente": "Inside Privacy / CISA",
       "fecha": "2026-12-13",
-      "tags": ["agentes IA", "automatización"]
+      "tags": [
+        "agentes IA",
+        "automatización"
+      ]
+    },
+    {
+      "id": "aws-agentcore-pagos-comercio-agentico-diciembre-2026",
+      "titulo": "AWS extiende los pagos de AgentCore al comercio agéntico",
+      "resumen": "Amazon Web Services amplió el 9 de diciembre las capacidades de pagos de AgentCore para habilitar transacciones de agentes de IA en escenarios de comercio agéntico. El movimiento se suma a iniciativas similares como las compras delegadas de Walmart.",
+      "url": "https://aiagentstore.ai/ai-agent-news/2026-december",
+      "fuente": "AI Agent Store / AWS",
+      "fecha": "2026-12-09",
+      "tags": [
+        "agentes IA",
+        "automatización"
+      ]
     },
     {
       "id": "anthropic-prohibicion-claude-criptografia-diciembre-2026",
@@ -81,7 +129,10 @@
       "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
       "fuente": "TechCrunch / Bloomberg",
       "fecha": "2026-12-08",
-      "tags": ["Claude", "LLMs"]
+      "tags": [
+        "Claude",
+        "LLMs"
+      ]
     },
     {
       "id": "lag-logic-augmented-generation-razonamiento-diciembre-2026",
@@ -90,7 +141,10 @@
       "url": "https://github.com/endse/Assistant/issues/2",
       "fuente": "AI Daily Radar / arXiv",
       "fecha": "2026-12-08",
-      "tags": ["RAG", "LLMs"]
+      "tags": [
+        "RAG",
+        "LLMs"
+      ]
     },
     {
       "id": "microsoft-foundry-iq-serverless-ga-diciembre-2026",
@@ -99,7 +153,11 @@
       "url": "https://market.us/press-release/retrieval-augmented-generation-top-companies/",
       "fuente": "Market.us / Microsoft",
       "fecha": "2026-12-07",
-      "tags": ["RAG", "automatización", "LLMs"]
+      "tags": [
+        "RAG",
+        "automatización",
+        "LLMs"
+      ]
     },
     {
       "id": "colombia-adopcion-ia-78-organizaciones-ey-diciembre-2026",
@@ -108,7 +166,10 @@
       "url": "https://www.businesscol.com/colombia-avanza-en-el-uso-de-inteligencia-artificial-para-impulsar-productividad-empresarial/",
       "fuente": "BusinessCol / EY",
       "fecha": "2026-12-07",
-      "tags": ["Colombia tech", "automatización"]
+      "tags": [
+        "Colombia tech",
+        "automatización"
+      ]
     }
   ]
 }
