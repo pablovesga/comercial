@@ -1,7 +1,53 @@
 {
-  "generado": "2026-12-21T13:10:00Z",
+  "generado": "2026-12-23T13:10:00Z",
   "semana": "2026-W52",
   "items": [
+    {
+      "id": "moonshot-kimi-k3-2-flash-contexto-1m-diciembre-2026",
+      "titulo": "Moonshot lanza Kimi K3.2 Flash, su primer modelo orientado a velocidad y costo",
+      "resumen": "Moonshot presentó Kimi K3.2 Flash con una ventana de contexto de 1 millón de tokens. Según el agregador, es su primer modelo enfocado en velocidad y bajo costo (detalle sin confirmar en fuente primaria).",
+      "url": "https://join.dev/news/ai/2026-12-22/",
+      "fuente": "join.dev",
+      "fecha": "2026-12-22",
+      "tags": [
+        "LLMs"
+      ]
+    },
+    {
+      "id": "micro1-adquiere-openhands-agentes-codigo-diciembre-2026",
+      "titulo": "micro1 acordó adquirir OpenHands en una operación de más de 100 millones de dólares",
+      "resumen": "La compra de OpenHands, plataforma de agentes de código abierto, se valora en más de USD 100 millones. Información reportada por un agregador; falta confirmación oficial.",
+      "url": "https://join.dev/news/ai/2026-12-22/",
+      "fuente": "join.dev",
+      "fecha": "2026-12-22",
+      "tags": [
+        "agentes IA",
+        "automatización"
+      ]
+    },
+    {
+      "id": "meta-muse-network-shared-spaces-agentes-diciembre-2026",
+      "titulo": "Meta presenta Muse Network y Shared Spaces para que agentes personales coordinen tareas",
+      "resumen": "Meta introdujo espacios compartidos en los que los agentes personales de distintos usuarios pueden coordinar tareas. Se suma a la expansión de su agente Muse a la Unión Europea.",
+      "url": "https://join.dev/news/ai/2026-12-22/",
+      "fuente": "join.dev",
+      "fecha": "2026-12-22",
+      "tags": [
+        "agentes IA",
+        "automatización"
+      ]
+    },
+    {
+      "id": "anthropic-actualiza-reglas-claude-diciembre-2026",
+      "titulo": "Anthropic actualiza las reglas de Claude para supervisar mejor la IA",
+      "resumen": "Un agregador reporta que Anthropic modificó las reglas que rigen a Claude con foco en un mejor control de los sistemas de IA. Los detalles no están confirmados en fuentes primarias.",
+      "url": "https://join.dev/news/ai/2026-12-22/",
+      "fuente": "join.dev",
+      "fecha": "2026-12-22",
+      "tags": [
+        "Claude"
+      ]
+    },
     {
       "id": "anthropic-43000-agentes-internos-diciembre-2026",
       "titulo": "Anthropic reporta 43.000 agentes Claude internos: superan al personal humano en proporción 8 a 1",
