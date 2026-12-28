@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T13:10:00Z",
+  "generado": "2026-12-28T13:10:00Z",
   "semana": "2026-W52",
   "items": [
     {
@@ -49,72 +49,33 @@
       ]
     },
     {
-      "id": "anthropic-43000-agentes-internos-diciembre-2026",
-      "titulo": "Anthropic reporta 43.000 agentes Claude internos: superan al personal humano en proporción 8 a 1",
-      "resumen": "Anthropic publicó un informe interno el 16 de diciembre revelando que opera 43.000 agentes Claude —frente a solo 5.300 empleados humanos— y que en octubre más del 99% de los mensajes en canales públicos internos involucran a un agente. El informe documenta también cómo un equipo de agentes construyó su propia burocracia, solicitando permiso a otro agente 61.435 veces en un solo día.",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
-      "fuente": "The Neuron / Anthropic",
-      "fecha": "2026-12-16",
+      "id": "david-velez-asesor-ia-gobierno-colombia-dic-2026",
+      "titulo": "David Vélez será asesor ad honorem de IA del Gobierno de Colombia",
+      "resumen": "El presidente busca que Colombia sea referente en inteligencia artificial y la plantea como herramienta de transformación del país, no solo del Estado.",
+      "url": "https://occidente.co/colombia/abelardo-de-la-espriella-nombra-a-david-velez-asesor-en-ia-del-gobierno/",
+      "fuente": "Occidente",
+      "fecha": "2026-12-22",
       "tags": [
-        "agentes IA",
-        "Claude",
-        "automatización"
+        "Colombia tech"
       ]
     },
     {
-      "id": "agentes-ia-burocracia-61435-permisos-diciembre-2026",
-      "titulo": "TechCrunch: los agentes de IA enfrentan un problema de 'trabajo vacío' y burocracia autogenerada",
-      "resumen": "Un análisis de TechCrunch del 15 de diciembre señala que los agentes de IA desplegados en entornos reales generan trabajo vacío e ineficiencias inesperadas: en un caso documentado por Anthropic, un equipo de agentes solicitó permiso a otro agente 61.435 veces en un día, y los enjambres de agentes en problemas de matemáticas rindieron peor que un agente solo. Los hallazgos cuestionan el supuesto de que más agentes equivalen a mejor desempeño.",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
-      "fuente": "TechCrunch",
-      "fecha": "2026-12-15",
+      "id": "colombia-cuarta-adopcion-ia-latam-ilia-2026",
+      "titulo": "Colombia sigue cuarta en adopción de IA en Latinoamérica según el ILIA 2026",
+      "resumen": "El país obtiene 56,8 puntos sobre 100, mientras Chile lidera con 71,4. Es un dato de octubre que sigue siendo referencia del año.",
+      "url": "https://www.larepublica.co/globoeconomia/colombia-se-mantiene-cuarta-en-adopcion-de-inteligencia-artificial-en-la-region-4507275",
+      "fuente": "La República",
+      "fecha": "2026-12-20",
       "tags": [
-        "agentes IA",
-        "automatización"
+        "Colombia tech"
       ]
     },
     {
-      "id": "walmart-agentes-ia-compras-autorizadas-diciembre-2026",
-      "titulo": "Walmart permite que agentes de IA realicen compras en nombre del cliente con límites de gasto configurables",
-      "resumen": "Walmart anunció que los clientes podrán autorizar agentes de IA para hacer compras en su nombre, estableciendo límites de gasto y categorías permitidas para controlar el alcance de las transacciones autónomas. La iniciativa convierte a Walmart en uno de los primeros grandes retailers en habilitar compras delegadas a agentes, en un modelo que apunta a reemplazar el flujo tradicional de búsqueda y carrito.",
-      "url": "https://aiagentstore.ai/ai-agent-news/this-week",
-      "fuente": "AI Agent Store",
-      "fecha": "2026-12-15",
-      "tags": [
-        "agentes IA",
-        "automatización"
-      ]
-    },
-    {
-      "id": "salesforce-agent-identity-memory-credenciales-diciembre-2026",
-      "titulo": "Salesforce lanza Agent Identity y Agent Memory: los agentes de IA reciben credenciales e identidad propias",
-      "resumen": "Salesforce introdujo Agent Identity, que otorga a los agentes de IA credenciales independientes para interactuar con sistemas empresariales sin compartir las del usuario humano, y Agent Memory, que permite a los agentes retener contexto entre sesiones. Las dos funcionalidades son parte del esfuerzo de Salesforce por consolidar Agentforce como infraestructura de agentes de nivel empresarial.",
-      "url": "https://aiagentstore.ai/ai-agent-news/this-week",
-      "fuente": "AI Agent Store / Salesforce",
-      "fecha": "2026-12-15",
-      "tags": [
-        "agentes IA",
-        "automatización"
-      ]
-    },
-    {
-      "id": "akamai-agent-security-descubrimiento-empresa-diciembre-2026",
-      "titulo": "Akamai lanza Agent Security: herramienta para descubrir, mapear y proteger agentes de IA en empresas",
-      "resumen": "Akamai presentó Akamai Agent Security, una solución diseñada para que las empresas descubran todos los agentes de IA desplegados en su infraestructura, mapeen sus permisos y flujos de datos, y apliquen políticas de seguridad consistentes. El lanzamiento coincide con el crecimiento exponencial del número de agentes en entornos corporativos y con las alertas recientes de CISA y el FBI sobre marcos agénticos mal configurados.",
-      "url": "https://blog.mean.ceo/ai-agents-news-december-2026/",
-      "fuente": "Mean CEO / Akamai",
-      "fecha": "2026-12-15",
-      "tags": [
-        "agentes IA",
-        "automatización"
-      ]
-    },
-    {
-      "id": "google-a2ui-1-0-gemini-agente-proactivo-diciembre-2026",
-      "titulo": "Google lanza A2UI 1.0 para interfaces de agentes y un agente Gemini proactivo para tareas cotidianas",
-      "resumen": "Google publicó la versión 1.0 de A2UI, un estándar para que los agentes de IA construyan interfaces de usuario, y presentó un agente Gemini proactivo que anticipa tareas del día a día. Según el reporte del 15 de diciembre, ambos anuncios refuerzan la apuesta de Google por agentes integrados en sus productos.",
-      "url": "https://aiagentstore.ai/ai-agent-news/daily/2026-12-15",
-      "fuente": "AI Agent Store / Google",
+      "id": "google-a2ui-1-0-interfaces-agentes-dic-2026",
+      "titulo": "Google lanza A2UI 1.0 para interfaces de agentes y un agente Gemini proactivo",
+      "resumen": "A2UI 1.0 permite llamadas de función bidireccionales en interfaces de agentes. El mismo resumen menciona un agente Gemini proactivo para tareas cotidianas.",
+      "url": "https://n8nlab.io/news/ai-news-roundup-december-fifteen-agents-get-rules",
+      "fuente": "n8nlab",
       "fecha": "2026-12-15",
       "tags": [
         "agentes IA",
@@ -122,46 +83,23 @@
       ]
     },
     {
-      "id": "anthropic-claude-science-beta-planes-pago-diciembre-2026",
-      "titulo": "Anthropic integra Claude Science en planes pagos de Claude y cierra la app independiente el 16 de diciembre",
-      "resumen": "Anthropic lanzó Claude Science en beta dentro de Claude para todos los usuarios de planes de pago, trasladando las capacidades científicas de la app independiente directamente a la interfaz principal. La aplicación standalone de Claude Science cerró para la mayoría de los planes el 16 de diciembre de 2026, con una extensión hasta el 8 de enero de 2027 para clientes Enterprise.",
-      "url": "https://cryptobriefing.com/anthropic-claude-science-beta-paid-plans",
-      "fuente": "Crypto Briefing / Anthropic",
-      "fecha": "2026-12-14",
-      "tags": [
-        "Claude",
-        "LLMs"
-      ]
-    },
-    {
-      "id": "deepseek-v41-flash-1214-lanzamiento-diciembre-2026",
-      "titulo": "DeepSeek lanza V4.1 Flash 1214: nuevo modelo de razonamiento rápido con fecha de corte del 14 de diciembre",
-      "resumen": "DeepSeek publicó V4.1 Flash 1214 el 14 de diciembre de 2026, la versión más reciente de su serie Flash orientada a razonamiento de bajo costo y alta velocidad, sumándose a la veintena de modelos LLM lanzados en diciembre por distintos proveedores. El modelo se posiciona como alternativa a los modelos de razonamiento rápido de OpenAI y Anthropic para tareas de codificación y análisis con presupuesto computacional limitado.",
-      "url": "https://llmgateway.io/timeline/2026",
-      "fuente": "LLM Gateway / DeepSeek",
-      "fecha": "2026-12-14",
-      "tags": [
-        "LLMs"
-      ]
-    },
-    {
-      "id": "cisa-fbi-alertas-marcos-agenticos-ia-diciembre-2026",
-      "titulo": "CISA y FBI emiten guía conjunta internacional sobre adopción segura de marcos agénticos de IA",
-      "resumen": "CISA, el FBI y socios internacionales actualizaron el 11 de diciembre su guía conjunta sobre marcos agénticos de IA, recomendando limitar el despliegue inicial a tareas de bajo riesgo, mantener supervisión humana activa y restringir el acceso de los agentes a datos sensibles y sistemas críticos. La alerta responde al uso documentado de frameworks agénticos por parte de actores maliciosos para automatizar intrusiones, según reportes del FBI de principios de diciembre.",
-      "url": "https://insideprivacy.com/artificial-intelligence/cisa-and-fbi-issue-alerts-on-malicious-use-of-agentic-ai-frameworks",
-      "fuente": "Inside Privacy / CISA",
-      "fecha": "2026-12-13",
-      "tags": [
-        "agentes IA",
-        "automatización"
-      ]
-    },
-    {
-      "id": "aws-agentcore-pagos-comercio-agentico-diciembre-2026",
-      "titulo": "AWS extiende los pagos de AgentCore al comercio agéntico",
-      "resumen": "Amazon Web Services amplió el 9 de diciembre las capacidades de pagos de AgentCore para habilitar transacciones de agentes de IA en escenarios de comercio agéntico. El movimiento se suma a iniciativas similares como las compras delegadas de Walmart.",
+      "id": "github-copilot-fusion-disponible-dic-2026",
+      "titulo": "GitHub pone Copilot Fusion disponible en todos los planes",
+      "resumen": "Copilot Fusion enruta modelos y flujos de trabajo turno a turno. Un resumen afirma que lidera un benchmark de 17 agentes de código; sin verificar.",
       "url": "https://aiagentstore.ai/ai-agent-news/2026-december",
-      "fuente": "AI Agent Store / AWS",
+      "fuente": "AI Agent Store",
+      "fecha": "2026-12-10",
+      "tags": [
+        "agentes IA",
+        "LLMs"
+      ]
+    },
+    {
+      "id": "aws-agentcore-pagos-comercio-agentico-dic-2026",
+      "titulo": "AWS extiende AgentCore a pagos para comercio agéntico",
+      "resumen": "Según un resumen, los agentes de compra podrán cerrar ventas en el chat con Stripe, PayPal y Amazon Pay. El dato proviene de un agregador y no se verificó en AWS.",
+      "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-december-7-2026",
+      "fuente": "AI Agents Directory",
       "fecha": "2026-12-09",
       "tags": [
         "agentes IA",
@@ -169,51 +107,37 @@
       ]
     },
     {
-      "id": "anthropic-prohibicion-claude-criptografia-diciembre-2026",
-      "titulo": "Anthropic prohíbe usar Claude para investigar vulnerabilidades en criptografía de uso masivo",
-      "resumen": "Anthropic actualizó su política de uso para prohibir explícitamente el uso de Claude —incluyendo Opus 5.5, Fable 5.2 y Mythos 5.2— en el desarrollo de métodos para romper criptografía ampliamente desplegada, una medida que se extendió incluso a participantes de su Cyber Verification Program. Bloomberg y TechCrunch reportaron que la decisión surgió tras investigaciones recientes con estos modelos que encendieron alarmas en agencias federales de EE.UU.",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "fuente": "TechCrunch / Bloomberg",
-      "fecha": "2026-12-08",
+      "id": "f5-zenity-seguridad-agentes-dic-2026",
+      "titulo": "F5 acuerda adquirir Zenity, firma de seguridad para agentes de IA, por 700 millones",
+      "resumen": "La operación refleja el peso creciente de la seguridad en agentes. Información de un agregador, pendiente de confirmación oficial.",
+      "url": "https://aiagentstore.ai/ai-agent-news/2026-december",
+      "fuente": "AI Agent Store",
+      "fecha": "2026-12-09",
       "tags": [
-        "Claude",
+        "agentes IA"
+      ]
+    },
+    {
+      "id": "cognition-valoracion-78b-agentes-codigo-dic-2026",
+      "titulo": "Cognition alcanza valoración de 78.000 millones tras una ronda de 3.000 millones",
+      "resumen": "La ronda refuerza el auge de los agentes de programación. Cifras reportadas por un agregador, sin confirmar.",
+      "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-december-5-2026",
+      "fuente": "AI Agents Directory",
+      "fecha": "2026-12-05",
+      "tags": [
+        "agentes IA",
         "LLMs"
       ]
     },
     {
-      "id": "lag-logic-augmented-generation-razonamiento-diciembre-2026",
-      "titulo": "LAG: nueva arquitectura de generación aumentada con lógica descompone consultas antes de recuperar información",
-      "resumen": "Un paper publicado el 8 de diciembre propone LAG (Logic-Augmented Generation), una variante de RAG que añade un planificador de razonamiento simbólico previo a la recuperación: el sistema descompone cada consulta en sub-preguntas y solo entonces ejecuta la recuperación por sub-tarea, reduciendo errores de recuperación en consultas complejas. Los resultados publicados superan a pipelines RAG densos estándar especialmente en dominios con razonamiento de múltiples pasos.",
-      "url": "https://github.com/endse/Assistant/issues/2",
-      "fuente": "AI Daily Radar / arXiv",
-      "fecha": "2026-12-08",
+      "id": "salesforce-agent-identity-agent-memory-dic-2026",
+      "titulo": "Salesforce presenta Agent Identity y Agent Memory para agentes empresariales",
+      "resumen": "Salesforce introdujo el 3 de diciembre dos capacidades para dar identidad y memoria persistente a sus agentes. Reportado por un agregador; sin confirmar en fuente primaria.",
+      "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-december-3-2026",
+      "fuente": "AI Agents Directory",
+      "fecha": "2026-12-03",
       "tags": [
-        "RAG",
-        "LLMs"
-      ]
-    },
-    {
-      "id": "microsoft-foundry-iq-serverless-ga-diciembre-2026",
-      "titulo": "Microsoft prepara la disponibilidad general de Foundry IQ Serverless: RAG administrado sin infraestructura propia",
-      "resumen": "Microsoft anunció la inminente disponibilidad general de Foundry IQ Serverless en diciembre de 2026, su servicio de RAG administrado sin servidor que permite a las empresas construir pipelines de recuperación aumentada sin gestionar infraestructura de búsqueda vectorial. La herramienta se posiciona como respuesta directa a la creciente demanda corporativa de RAG de bajo mantenimiento, en un mercado que proyecta alcanzar 28,4 mil millones de dólares para 2036.",
-      "url": "https://market.us/press-release/retrieval-augmented-generation-top-companies/",
-      "fuente": "Market.us / Microsoft",
-      "fecha": "2026-12-07",
-      "tags": [
-        "RAG",
-        "automatización",
-        "LLMs"
-      ]
-    },
-    {
-      "id": "colombia-adopcion-ia-78-organizaciones-ey-diciembre-2026",
-      "titulo": "EY: el 78% de las organizaciones colombianas ya implementó IA y pymes duplicaron su adopción desde 2024",
-      "resumen": "Un informe de EY divulgado en diciembre indica que el 78% de las organizaciones en Colombia han implementado inteligencia artificial, liderado por el sector tecnológico, mientras que el porcentaje de pymes con IA pasó del 29% en 2024 al 66% en 2026. Los casos de uso más extendidos incluyen scoring automático de crédito, automatización de siniestros y análisis predictivo de ventas, según fuentes del sector.",
-      "url": "https://www.businesscol.com/colombia-avanza-en-el-uso-de-inteligencia-artificial-para-impulsar-productividad-empresarial/",
-      "fuente": "BusinessCol / EY",
-      "fecha": "2026-12-07",
-      "tags": [
-        "Colombia tech",
+        "agentes IA",
         "automatización"
       ]
     }
