@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-28T13:10:00Z",
-  "semana": "2026-W52",
+  "generado": "2026-12-30T13:10:00Z",
+  "semana": "2026-W53",
   "items": [
     {
       "id": "moonshot-kimi-k3-2-flash-contexto-1m-diciembre-2026",
@@ -118,6 +118,18 @@
       ]
     },
     {
+      "id": "agentphone-semilla-4-5m-numeros-telefono-agentes-dic-2026",
+      "titulo": "AgentPhone levanta 4,5 millones para dar números de teléfono a agentes de IA",
+      "resumen": "La ronda semilla apunta a que los agentes puedan llamar y recibir llamadas de forma autónoma. Reportado por un agregador; falta verificar.",
+      "url": "https://aiagentstore.ai/ai-agent-news/2026-december",
+      "fuente": "AI Agent Store",
+      "fecha": "2026-12-09",
+      "tags": [
+        "agentes IA",
+        "automatización"
+      ]
+    },
+    {
       "id": "cognition-valoracion-78b-agentes-codigo-dic-2026",
       "titulo": "Cognition alcanza valoración de 78.000 millones tras una ronda de 3.000 millones",
       "resumen": "La ronda refuerza el auge de los agentes de programación. Cifras reportadas por un agregador, sin confirmar.",
@@ -127,6 +139,18 @@
       "tags": [
         "agentes IA",
         "LLMs"
+      ]
+    },
+    {
+      "id": "ora-ronda-75m-infraestructura-web-agentica-dic-2026",
+      "titulo": "Ora recauda 75 millones de dólares para infraestructura web de agentes",
+      "resumen": "La startup busca construir la capa de infraestructura para que los agentes naveguen y operen en la web. Dato de un agregador, sin confirmación en fuente primaria.",
+      "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-december-5-2026",
+      "fuente": "AI Agents Directory",
+      "fecha": "2026-12-04",
+      "tags": [
+        "agentes IA",
+        "automatización"
       ]
     },
     {
