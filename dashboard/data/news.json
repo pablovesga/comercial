@@ -1,7 +1,19 @@
 {
-  "generado": "2026-12-30T13:10:00Z",
+  "generado": "2027-01-01T13:03:44Z",
   "semana": "2026-W53",
   "items": [
+    {
+      "id": "el-espanol-agentes-autonomos-empresas-diciembre-2026",
+      "titulo": "La IA deja de hablar y empieza a trabajar: se consagran los agentes autónomos",
+      "resumen": "El Español destaca que Salesforce, Google Cloud, ServiceNow y GitHub integran agentes para coordinar datos, aplicaciones y procesos. También han surgido empresas que venden herramientas para construir esos agentes.",
+      "url": "https://www.elespanol.com/invertia/disruptores/grandes-actores/tecnologicas/20261224/inteligencia-artificial-deja-hablar-empieza-trabajar-consagra-agentes-autonomos/1003744487496_0.html",
+      "fuente": "El Español",
+      "fecha": "2026-12-24",
+      "tags": [
+        "agentes IA",
+        "automatización"
+      ]
+    },
     {
       "id": "moonshot-kimi-k3-2-flash-contexto-1m-diciembre-2026",
       "titulo": "Moonshot lanza Kimi K3.2 Flash, su primer modelo orientado a velocidad y costo",
